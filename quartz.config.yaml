@@ -208,7 +208,7 @@ plugins:
         strict: false
         reactionsEnabled: true
         inputPosition: top
-        theme: light
+        theme: preferred_color_scheme
     layout:
       position: afterBody
       priority: 10
