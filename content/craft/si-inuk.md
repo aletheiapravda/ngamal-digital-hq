@@ -9,7 +9,7 @@ tags:
   - manggarai-barat
 ---
 
-> **Status Proyek:** 🌳 *Evergreen* — Telah diseminarkan, melewati sosialisasi internal & eksternal, dan aktif digunakan.  
+> **Status Proyek:** 🌳 _Evergreen_ — Telah diseminarkan, melewati sosialisasi internal & eksternal, dan aktif digunakan.<br>
 > **Akses Aplikasi:** [si-inuk-ten.vercel.app](https://si-inuk-ten.vercel.app/)
 
 Tidak ada inovasi teknologi yang lahir dari ruang hampa—semuanya selalu berawal dari keresahan nyata di lapangan. Bagi saya, keresahan itu muncul saat menjalankan tugas sebagai **Penyuluh Sosial Ahli Pertama** di **Dinas Sosial, Pemberdayaan Perempuan dan Perlindungan Anak (DINSOSP3A) Kabupaten Manggarai Barat**.
@@ -21,30 +21,37 @@ Dari masalah nyata inilah **SI-INUK (Sistem Integrasi Navigasi Unit Kesejahteraa
 ---
 
 ### Suka Duka Pemula: Belajar Pemrograman Sambil Praktik dari Nol
-Membangun aplikasi web penuh (*full-stack*) dalam tenggat waktu Latsar CPNS yang ketat bukanlah hal mudah—terutama karena saat memulai proyek ini, **saya benar-benar seorang pemula yang belum memahami dunia pemrograman**.
+
+Membangun aplikasi web penuh (_full-stack_) dalam tenggat waktu Latsar CPNS yang ketat bukanlah hal mudah—terutama karena saat memulai proyek ini, **saya benar-benar seorang pemula yang belum memahami dunia pemrograman**.
 
 Perjalanan ini menjadi ruang belajar intensif dengan dinamika suka dan duka yang tak terlupakan:
-* **Duka & Tantangan Teknis:** Memahami struktur kode modern (*Next.js App Router*, *TypeScript*, dan skema relasional *PostgreSQL*) dari nol sering kali terasa membingungkan. Ada kalanya kode mengalami galat (*error*), skema tabel perlu dirombak berulang kali, hingga momen menegangkan ketika repositori GitHub sempat gagal terhubung ke Vercel saat proses *deployment*. Untuk menjaga keamanan hasil kerja keras dari risiko kode rusak, saya bahkan menerapkan disiplin pencadangan berkala hingga **8 versi *rebuild*** (`SI_INUK_REBUILD_1` sampai `8`).
-* **Suka & Kepuasan Belajar Sambil Praktik (*Learning by Doing*):** Setiap baris kode yang akhirnya berhasil berjalan memberikan kepuasan tersendiri. Saat peta persebaran LKS Kabupaten Manggarai Barat (`manggarai-barat.geojson`) berhasil tampil interaktif, formulir pendaftaran digital berfungsi mulus, dan tanda daftar dinas dapat diunduh secara mandiri oleh lembaga, semua rasa lelah terbayar lunas.
+
+- **Duka & Tantangan Teknis:** Memahami struktur kode modern (_Next.js App Router_, _TypeScript_, dan skema relasional _PostgreSQL_) dari nol sering kali terasa membingungkan. Ada kalanya kode mengalami galat (_error_), skema tabel perlu dirombak berulang kali, hingga momen menegangkan ketika repositori GitHub sempat gagal terhubung ke Vercel saat proses _deployment_. Untuk menjaga keamanan hasil kerja keras dari risiko kode rusak, saya bahkan menerapkan disiplin pencadangan berkala hingga **8 versi _rebuild_** (`SI_INUK_REBUILD_1` sampai `8`).
+- **Suka & Kepuasan Belajar Sambil Praktik (_Learning by Doing_):** Setiap baris kode yang akhirnya berhasil berjalan memberikan kepuasan tersendiri. Saat peta persebaran LKS Kabupaten Manggarai Barat (`manggarai-barat.geojson`) berhasil tampil interaktif, formulir pendaftaran digital berfungsi mulus, dan tanda daftar dinas dapat diunduh secara mandiri oleh lembaga, semua rasa lelah terbayar lunas.
 
 ---
 
 ### Alur Lengkap Pembuatan & Evolusi Arsitektur SI-INUK
 
 #### 1. Konsultasi, Identifikasi Masalah, dan Perancangan Skema Data
-Proyek dimulai pada awal September 2026 melalui konsultasi intensif bersama pimpinan, Mentor (Sekretaris DINSOSP3A), dan Kepala Bidang Pemberdayaan Sosial. Setelah memetakan akar masalah menggunakan analisis APKL dan *Fishbone*, saya merancang arsitektur basis data terstruktur di **Supabase** dengan **20 tabel relasional** (`profiles`, `lks`, `lks_legalitas`, `lks_sdm`, `lks_layanan`, `lks_pm`, `lks_sarpras`, `lks_tanda_daftar`, hingga referensi `wilayah`) serta penyimpanan dokumen digital (*Supabase Storage*).
 
-#### 2. Perakitan Sistem di *GitHub Codespaces* (*8 Fase Iterasi*)
-Seluruh proses penulisan kode dilakukan secara *cloud* di **GitHub Codespaces** menggunakan tumpukan teknologi modern: **Next.js, TypeScript, Tailwind CSS, Leaflet (Web-GIS), dan Supabase**:
-* **Pemisahan Hak Akses (*Role-Based Access*):** Membangun dua gerbang kerja utama—**Dasbor Admin Dinas** (untuk verifikasi berkas, pemantauan statistik, ekspor PDF/Excel, dan penerbitan Tanda Daftar Dinas resmi) serta **Portal Mandiri LKS** (agar setiap lembaga dapat login dan memperbarui data identitas, legalitas, SDM, penerima manfaat, serta sarana prasarana mereka secara langsung).
-* **Pemetaan Geospasial & Modul Ekosistem PSKS:** Mengintegrasikan peta sebaran wilayah Kabupaten Manggarai Barat (`psks-map.tsx`) serta menyiapkan kerangka modular untuk **6 pilar PSKS** (LKS, LK3, TKSK, TAGANA, Karang Taruna, dan PSM).
+Proyek dimulai pada awal September 2026 melalui konsultasi intensif bersama pimpinan, Mentor (Sekretaris DINSOSP3A), dan Kepala Bidang Pemberdayaan Sosial. Setelah memetakan akar masalah menggunakan analisis APKL dan _Fishbone_, saya merancang arsitektur basis data terstruktur di **Supabase** dengan **20 tabel relasional** (`profiles`, `lks`, `lks_legalitas`, `lks_sdm`, `lks_layanan`, `lks_pm`, `lks_sarpras`, `lks_tanda_daftar`, hingga referensi `wilayah`) serta penyimpanan dokumen digital (_Supabase Storage_).
 
-#### 3. *Deployment* Produksi & Uji Coba 30 Skenario
+#### 2. Perakitan Sistem di _GitHub Codespaces_ (_8 Fase Iterasi_)
+
+Seluruh proses penulisan kode dilakukan secara _cloud_ di **GitHub Codespaces** menggunakan tumpukan teknologi modern: **Next.js, TypeScript, Tailwind CSS, Leaflet (Web-GIS), dan Supabase**:
+
+- **Pemisahan Hak Akses (_Role-Based Access_):** Membangun dua gerbang kerja utama—**Dasbor Admin Dinas** (untuk verifikasi berkas, pemantauan statistik, ekspor PDF/Excel, dan penerbitan Tanda Daftar Dinas resmi) serta **Portal Mandiri LKS** (agar setiap lembaga dapat login dan memperbarui data identitas, legalitas, SDM, penerima manfaat, serta sarana prasarana mereka secara langsung).
+- **Pemetaan Geospasial & Modul Ekosistem PSKS:** Mengintegrasikan peta sebaran wilayah Kabupaten Manggarai Barat (`psks-map.tsx`) serta menyiapkan kerangka modular untuk **6 pilar PSKS** (LKS, LK3, TKSK, TAGANA, Karang Taruna, dan PSM).
+
+#### 3. _Deployment_ Produksi & Uji Coba 30 Skenario
+
 Setelah mengatasi kendala integrasi repositori, aplikasi resmi dipublikasikan melalui **Vercel** di alamat **[si-inuk-ten.vercel.app](https://si-inuk-ten.vercel.app/)**. Sebelum diperkenalkan ke publik, sistem diuji secara ketat melalui **30 skenario pengujian fungsional** (mulai dari validasi keamanan login, pengunggahan dokumen PDF, filter kecamatan, hingga responsivitas di ponsel dan komputer) dengan hasil **100% berhasil** pada seluruh fitur inti LKS.
 
 ---
 
 ### Dari Ruang Seminar Menuju Implementasi Nyata di Lapangan
+
 Keberhasilan SI-INUK tidak berhenti pada layar kode, melainkan telah melewati rangkaian validasi kelembagaan dan lapangan:
 
 1. **Seminar Laporan Aktualisasi Latsar CPNS:** Rancangan dan hasil implementasi SI-INUK berhasil dipertanggungjawabkan dan diseminarkan di hadapan Coach, Mentor, dan Penguji dari BPSDMD Provinsi Nusa Tenggara Timur.
@@ -53,7 +60,8 @@ Keberhasilan SI-INUK tidak berhenti pada layar kode, melainkan telah melewati ra
 
 ---
 
-### Status Saat Ini (*Evergreen*)
+### Status Saat Ini (_Evergreen_)
+
 Kini, **SI-INUK** telah melewati masa tugas Latsar dan berdiri sebagai sistem yang matang (**🌳 Evergreen**)—menjadi fondasi digitalisasi layanan kesejahteraan sosial di Kabupaten Manggarai Barat yang siap dikembangkan lebih luas ke seluruh modul PSKS di masa mendatang.
 
 ---
