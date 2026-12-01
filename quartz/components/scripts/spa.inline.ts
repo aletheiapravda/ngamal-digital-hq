@@ -368,85 +368,7 @@ setTimeout(injectNgamalExplorerMenu, 150);
 
 // NGAMAL_UI_SCRIPT
 (function() {
-  function getLang() {
-    const match = document.cookie.match(/googtrans=\/id\/(en|id)/);
-    if (match) return match[1];
-    return localStorage.getItem("ngamal-lang") || "id";
-  }
-
-  function setTranslateCookie(lang) {
-    const val = lang === "en" ? "/id/en" : "/id/id";
-    document.cookie = "googtrans=" + val + "; path=/";
-    document.cookie = "googtrans=" + val + "; path=/; domain=" + location.hostname;
-    localStorage.setItem("ngamal-lang", lang);
-  }
-
-  function triggerGoogleTranslate(lang) {
-    const select = document.querySelector("select.goog-te-combo") as HTMLSelectElement | null;
-    if (select) {
-      select.value = lang;
-      select.dispatchEvent(new Event("change"));
-      return true;
-    }
-    return false;
-  }
-
-  function loadGoogleTranslateEngine() {
-    if (!document.getElementById("google_translate_element")) {
-      const div = document.createElement("div");
-      div.id = "google_translate_element";
-      div.style.display = "none";
-      document.body.appendChild(div);
-    }
-    if (!(window as any).googleTranslateElementInit) {
-      (window as any).googleTranslateElementInit = function() {
-        new (window as any).google.translate.TranslateElement(
-          { pageLanguage: "id", includedLanguages: "en,id", autoDisplay: false },
-          "google_translate_element"
-        );
-        const current = getLang();
-        if (current === "en") {
-          setTimeout(() => triggerGoogleTranslate("en"), 400);
-        }
-      };
-      const s = document.createElement("script");
-      s.src = "https://google.com";
-      s.async = true;
-      document.body.appendChild(s);
-    }
-  }
-
-  function updateButtonLabel(lang: string) {
-    document.querySelectorAll(".ngamal-lang-toggle").forEach(btn => {
-      btn.textContent = lang === "en" ? "EN / ID" : "ID / EN";
-      btn.setAttribute("title", lang === "en" ? "English Active (Click for Bahasa Indonesia)" : "Bahasa Indonesia Aktif (Klik untuk English)");
-    });
-  }
-
-  function initNgamalUI() {
-    loadGoogleTranslateEngine();
-    const lang = getLang();
-
-    document.querySelectorAll(".sidebar.left .darkmode").forEach(dm => {
-      if (dm.parentElement && !dm.parentElement.querySelector(".ngamal-lang-toggle")) {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "ngamal-lang-toggle";
-        btn.textContent = lang === "en" ? "EN / ID" : "ID / EN";
-        btn.addEventListener("click", (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          const next = getLang() === "id" ? "en" : "id";
-          setTranslateCookie(next);
-          updateButtonLabel(next);
-          if (!triggerGoogleTranslate(next)) {
-            location.reload();
-          }
-        });
-        dm.parentElement.insertBefore(btn, dm);
-      }
-    });
-
+  function initNgamalSidebar() {
     const html = `
     <div class="ngamal-sb-list">
       <a href="/" class="ngamal-sb-link"><span class="ngamal-sb-title">Home</span><span class="ngamal-sb-sub">Beranda utama</span></a>
@@ -454,7 +376,7 @@ setTimeout(injectNgamalExplorerMenu, 150);
       <div class="ngamal-sb-divider"></div>
       <button type="button" class="ngamal-sb-dropdown-btn" aria-expanded="true">
         <span>EXPLORE</span>
-        <svg class="ngamal-sb-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        <svg class="ngamal-sb-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
       </button>
       <div class="ngamal-sb-dropdown-panel">
         <a href="/mindmap/" class="ngamal-sb-link"><span class="ngamal-sb-title">Knowledge Graph</span><span class="ngamal-sb-sub">Jaringan pengetahuan</span></a>
@@ -468,29 +390,24 @@ setTimeout(injectNgamalExplorerMenu, 150);
     </div>`;
 
     document.querySelectorAll(".explorer-content").forEach(el => {
-      if (!el.querySelector(".ngamal-sb-list")) {
-        el.insertAdjacentHTML("afterbegin", html);
-        const btn = el.querySelector(".ngamal-sb-dropdown-btn");
-        const panel = el.querySelector(".ngamal-sb-dropdown-panel");
-        if (btn && panel) {
-          btn.addEventListener("click", (e) => {
-            e.preventDefault();
-            e.stopPropagation();
-            const isOpen = btn.getAttribute("aria-expanded") === "true";
-            btn.setAttribute("aria-expanded", String(!isOpen));
-            panel.classList.toggle("is-collapsed", isOpen);
-          });
-        }
+      const existing = el.querySelector(".ngamal-sb-list");
+      if (existing) existing.remove();
+      el.insertAdjacentHTML("afterbegin", html);
+      const btn = el.querySelector(".ngamal-sb-dropdown-btn");
+      const panel = el.querySelector(".ngamal-sb-dropdown-panel");
+      if (btn && panel) {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const isOpen = btn.getAttribute("aria-expanded") === "true";
+          btn.setAttribute("aria-expanded", String(!isOpen));
+          panel.classList.toggle("is-collapsed", isOpen);
+        });
       }
     });
-
-    updateButtonLabel(lang);
-    if (lang === "en") {
-      setTimeout(() => triggerGoogleTranslate("en"), 350);
-    }
   }
 
-  document.addEventListener("nav", initNgamalUI);
-  window.addEventListener("DOMContentLoaded", initNgamalUI);
-  setTimeout(initNgamalUI, 150);
+  document.addEventListener("nav", initNgamalSidebar);
+  window.addEventListener("DOMContentLoaded", initNgamalSidebar);
+  setTimeout(initNgamalSidebar, 150);
 })();
