@@ -369,6 +369,14 @@ setTimeout(injectNgamalExplorerMenu, 150);
 // NGAMAL_UI_SCRIPT
 (function() {
   function initNgamalSidebar() {
+
+  document.querySelectorAll(".sidebar.left .page-title a").forEach(a => {
+    if (!a.dataset.stacked) {
+      a.dataset.stacked = "true";
+      a.innerHTML = "<span class=\"ngamal-title-stack\"><span>Ngamal's</span><span>Digital</span><span>Garden</span></span>";
+    }
+  });
+
     const html = `
     <div class="ngamal-sb-list">
       <a href="/" class="ngamal-sb-link"><span class="ngamal-sb-title">Home</span><span class="ngamal-sb-sub">Beranda utama</span></a>

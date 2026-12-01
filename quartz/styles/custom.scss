@@ -265,3 +265,24 @@ button.reader-mode {
 .ngamal-sb-dropdown-panel.is-collapsed {
   display: none !important;
 }
+
+/* Judul 3 Baris Bertingkat di Atas Bilah Pencarian (Desktop) */
+@media all and (min-width: 801px) {
+  .ngamal-title-stack {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.12;
+    font-size: 1.55rem;
+    letter-spacing: -0.01em;
+    margin-bottom: 0.25rem;
+  }
+}
+
+@media all and (max-width: 800px) {
+  .ngamal-title-stack {
+    display: inline;
+  }
+  .ngamal-title-stack span + span::before {
+    content: " ";
+  }
+}
