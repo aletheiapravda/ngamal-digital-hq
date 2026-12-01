@@ -133,6 +133,8 @@ plugins:
   - source: "@quartz-community/tag-page"
     enabled: true
   - source: "@quartz-community/explorer"
+    options:
+      title: Explorer
     enabled: true
     layout:
       position: left
