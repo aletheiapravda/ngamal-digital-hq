@@ -66,44 +66,103 @@
 
 /* Optimasi Tampilan Mobile / Handphone */
 @media all and (max-width: 800px) {
-  body {
-    font-size: 16px !important;
-    line-height: 1.65 !important;
+  html, body {
+    overflow-x: hidden !important;
+    width: 100% !important;
   }
 
   .page > #quartz-body {
-    padding-left: 1rem !important;
-    padding-right: 1rem !important;
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 0.75rem 1.1rem 2rem 1.1rem !important;
+    gap: 0.75rem !important;
+  }
+
+  /* Rapikan bilah atas (Judul, Tombol Menu, Search, Darkmode) dalam 1 baris sejajar */
+  .sidebar.left {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 99 !important;
+    background-color: var(--light) !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+    width: 100% !important;
+    padding: 0.65rem 0 !important;
+    margin-bottom: 0.5rem !important;
+    border-bottom: 1px solid rgba(130, 130, 130, 0.2) !important;
+    gap: 0.5rem !important;
+  }
+
+  .sidebar.left .page-title {
+    font-size: 1.05rem !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    flex: 1 !important;
+  }
+
+  .sidebar.left .search {
+    max-width: 110px !important;
+    flex-shrink: 1 !important;
+  }
+
+  .sidebar.left .search > .search-button {
+    padding: 0.35rem 0.55rem !important;
+    font-size: 0.8rem !important;
+  }
+
+  /* Rapikan ukuran teks & judul artikel agar nyaman dibaca di layar HP */
+  article {
+    font-size: 0.98rem !important;
+    line-height: 1.65 !important;
+    word-wrap: break-word !important;
+    overflow-wrap: break-word !important;
   }
 
   article h1 {
-    font-size: 1.65rem !important;
-    line-height: 1.25 !important;
+    font-size: 1.55rem !important;
+    line-height: 1.28 !important;
+    margin-top: 0.5rem !important;
   }
 
   article h3 {
-    font-size: 1.25rem !important;
-    margin-top: 1.5rem !important;
+    font-size: 1.2rem !important;
+    margin-top: 1.4rem !important;
   }
 
-  /* Pastikan semua gambar (termasuk screenshot Team-Hub) rapi dan tidak melebar keluar layar */
+  /* Pastikan semua gambar pas dengan layar HP */
   article img {
     max-width: 100% !important;
     height: auto !important;
     border-radius: 10px !important;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1) !important;
-    margin: 1rem 0 0.4rem 0 !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1) !important;
   }
 
-  /* Rapikan tombol menu hamburger & search di bagian atas layar HP */
-  .sidebar.left {
-    padding-top: 0.75rem !important;
-    padding-bottom: 0.75rem !important;
-    gap: 0.5rem !important;
+  /* Rapikan sidebar kanan (Graph View & Backlinks) yang pindah ke bawah di HP */
+  .sidebar.right {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    margin-top: 1.5rem !important;
+    padding-top: 1rem !important;
+    border-top: 1px solid rgba(130, 130, 130, 0.2) !important;
   }
 
-  /* Batasi tinggi Graph View di layar HP agar tidak terlalu panjang saat di-scroll */
   .graph > .graph-outer {
-    height: 220px !important;
+    height: 210px !important;
+  }
+
+  footer {
+    text-align: center !important;
+    font-size: 0.85rem !important;
+  }
+
+  footer ul {
+    justify-content: center !important;
   }
 }
