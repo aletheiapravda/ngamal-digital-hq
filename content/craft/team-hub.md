@@ -14,6 +14,9 @@ Bekerja dalam tim yang memiliki **Leader** dan beberapa anggota (*Member*)? Anda
 
 👉 **Daftarkan Tim & Coba Aplikasi Sekarang:** [team-hub-1pi.pages.dev](https://team-hub-1pi.pages.dev/)
 
+![Tampilan Dasbor Utama Team-Hub](/assets/team-hub-dashboard.png)
+*Tampilan Dasbor Utama Team-Hub — Mengelola tugas aktif, anggota binaan, agenda rapat, dan notulensi dalam satu ruang kerja.*
+
 ---
 
 Setiap sistem kerja yang solid selalu berawal dari satu kebutuhan sederhana: bagaimana menyatukan koordinasi tim, alur kerja, dan data dalam satu ruang kendali yang cepat, ringan, dan dapat diakses dari mana saja. Dari pemikiran itulah **Team-Hub** lahir—sebuah *workspace* kolaborasi tim modern yang saya rancang dan bangun dari nol menggunakan ekosistem **React, TypeScript, Vite, dan Supabase**.
