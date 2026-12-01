@@ -148,3 +148,46 @@ ul.section-ul > li.section-li > .section > ul.tags > li {
   display: inline-block !important;
   margin: 0 !important;
 }
+
+/* Gaya Tombol Dropdown INTERAKTIF untuk EXPLORE di Sidebar */
+.ngamal-sb-dropdown-btn {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  padding: 0.35rem 0.55rem !important;
+  border: none !important;
+  border-radius: 6px !important;
+  background: transparent !important;
+  cursor: pointer !important;
+  font-size: 0.68rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  color: var(--gray) !important;
+  text-transform: uppercase !important;
+  transition: background-color 0.15s ease, color 0.15s ease !important;
+}
+
+.ngamal-sb-dropdown-btn:hover {
+  background-color: rgba(128, 128, 128, 0.1) !important;
+  color: var(--dark) !important;
+}
+
+.ngamal-sb-chevron {
+  transition: transform 0.2s ease !important;
+}
+
+.ngamal-sb-dropdown-btn[aria-expanded="false"] .ngamal-sb-chevron {
+  transform: rotate(-90deg) !important;
+}
+
+.ngamal-sb-dropdown-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding-left: 0.2rem;
+}
+
+.ngamal-sb-dropdown-panel.is-collapsed {
+  display: none !important;
+}
