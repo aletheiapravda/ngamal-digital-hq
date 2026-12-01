@@ -66,8 +66,7 @@
 
 /* Optimasi Tampilan Mobile / Handphone */
 @media all and (max-width: 800px) {
-  html,
-  body {
+  html, body {
     overflow-x: hidden !important;
     width: 100% !important;
   }
