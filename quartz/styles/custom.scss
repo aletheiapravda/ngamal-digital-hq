@@ -63,3 +63,47 @@
   font-size: 0.86rem !important;
   display: block !important;
 }
+
+/* Optimasi Tampilan Mobile / Handphone */
+@media all and (max-width: 800px) {
+  body {
+    font-size: 16px !important;
+    line-height: 1.65 !important;
+  }
+
+  .page > #quartz-body {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  article h1 {
+    font-size: 1.65rem !important;
+    line-height: 1.25 !important;
+  }
+
+  article h3 {
+    font-size: 1.25rem !important;
+    margin-top: 1.5rem !important;
+  }
+
+  /* Pastikan semua gambar (termasuk screenshot Team-Hub) rapi dan tidak melebar keluar layar */
+  article img {
+    max-width: 100% !important;
+    height: auto !important;
+    border-radius: 10px !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1) !important;
+    margin: 1rem 0 0.4rem 0 !important;
+  }
+
+  /* Rapikan tombol menu hamburger & search di bagian atas layar HP */
+  .sidebar.left {
+    padding-top: 0.75rem !important;
+    padding-bottom: 0.75rem !important;
+    gap: 0.5rem !important;
+  }
+
+  /* Batasi tinggi Graph View di layar HP agar tidak terlalu panjang saat di-scroll */
+  .graph > .graph-outer {
+    height: 220px !important;
+  }
+}
