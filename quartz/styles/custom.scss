@@ -166,3 +166,25 @@
     justify-content: center !important;
   }
 }
+
+/* Beri jarak atas pada panel menu Explorer saat dibuka di HP agar tidak bertabrakan dengan tombol hamburger */
+@media all and (max-width: 800px) {
+  .explorer .explorer-content,
+  .explorer-content {
+    padding-top: 3.75rem !important;
+    padding-left: 1.25rem !important;
+    padding-right: 1.25rem !important;
+  }
+
+  .explorer button.mobile-explorer,
+  button.mobile-explorer {
+    position: fixed !important;
+    top: 0.85rem !important;
+    right: 1.1rem !important;
+    left: auto !important;
+    z-index: 1001 !important;
+    background: var(--light) !important;
+    padding: 0.4rem !important;
+    border-radius: 8px !important;
+  }
+}
