@@ -343,7 +343,7 @@ function injectNgamalExplorerMenu() {
   const menuHTML = `
   <div class="ngamal-sb-list">
     <a href="/" class="ngamal-sb-link"><span class="ngamal-sb-title">Home</span><span class="ngamal-sb-sub">Beranda utama</span></a>
-    <a href="/about" class="ngamal-sb-link"><span class="ngamal-sb-title">About Me</span><span class="ngamal-sb-sub">Profil dan perjalanan</span></a>
+    <a href="/about" class="ngamal-sb-link"><span class="ngamal-sb-title">About</span><span class="ngamal-sb-sub">Profil dan perjalanan</span></a>
     <div class="ngamal-sb-divider"></div>
     <div class="ngamal-sb-section">EXPLORE</div>
     <a href="/mindmap/" class="ngamal-sb-link"><span class="ngamal-sb-title">Knowledge Graph</span><span class="ngamal-sb-sub">Jaringan pengetahuan</span></a>
@@ -380,7 +380,7 @@ setTimeout(injectNgamalExplorerMenu, 150);
     const html = `
     <div class="ngamal-sb-list">
       <a href="/" class="ngamal-sb-link"><span class="ngamal-sb-title">Home</span><span class="ngamal-sb-sub">Beranda utama</span></a>
-      <a href="/about" class="ngamal-sb-link"><span class="ngamal-sb-title">About Me</span><span class="ngamal-sb-sub">Profil dan perjalanan</span></a>
+      <a href="/about" class="ngamal-sb-link"><span class="ngamal-sb-title">About</span><span class="ngamal-sb-sub">Profil dan perjalanan</span></a>
       <div class="ngamal-sb-divider"></div>
       <button type="button" class="ngamal-sb-dropdown-btn" aria-expanded="true">
         <span>EXPLORE</span>

@@ -286,3 +286,43 @@ button.reader-mode {
     content: " ";
   }
 }
+
+/* Tata Letak Foto Profil Elegan di Halaman About */
+.ngamal-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 1rem 0 1.75rem 0;
+  padding: 1.1rem;
+  border-radius: 14px;
+  background-color: rgba(128, 128, 128, 0.05);
+  border: 1px solid rgba(128, 128, 128, 0.16);
+}
+
+.ngamal-profile-photo {
+  width: 135px !important;
+  height: 165px !important;
+  object-fit: cover !important;
+  object-position: center top !important;
+  border-radius: 12px !important;
+  flex-shrink: 0 !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14) !important;
+  margin: 0 !important;
+}
+
+.ngamal-profile-intro p {
+  margin: 0 !important;
+  line-height: 1.65 !important;
+}
+
+@media all and (max-width: 650px) {
+  .ngamal-profile-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  .ngamal-profile-photo {
+    width: 150px !important;
+    height: 185px !important;
+  }
+}
