@@ -2,10 +2,9 @@
 title: Craft
 ---
 
-Daftar karya, tulisan pilihan, dan proyek yang sedang atau telah dikerjakan.
+Daftar karya, aplikasi yang sedang dibangun, serta dokumentasi rekayasa di balik layar.
 
 ### Proyek & Eksplorasi Utama
-
-- [[craft/team-hub|Team-Hub: Workspace Kolaborasi Tim dari Nol hingga Siap Produksi]] _(🌿 Budding)_ — [Live Demo](https://team-hub-1pi.pages.dev/)
-- [[craft/pin-dinsosp3a|PIN DINSOSP3A: Pemetaan Spasial & Informasi Terpadu 12 Kecamatan Manggarai Barat]] _(🌱 Seedling — Dalam Pengembangan)_
-- [[craft/membangun-taman-digital|Membangun Ngamal's Digital Garden dari Nol]] _(🌿 Budding)_
+- [[craft/membangun-taman-digital|Membangun Ngamal's Digital Garden: Merancang Rumah Digital dari Nol]] *(🌳 Evergreen)*
+- [[craft/pin-dinsosp3a|PIN DINSOSP3A: Peta Informasi Publik & Pemetaan Spasial 12 Kecamatan Manggarai Barat]] *(🌱 Seedling)*
+- [[craft/team-hub|Team-Hub: Workspace Kolaborasi Tim dari Nol hingga Siap Produksi]] *(🌿 Budding)* — [Live Demo](https://team-hub-1pi.pages.dev/)
