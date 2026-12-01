@@ -1,5 +1,6 @@
 ---
 title: Selamat Datang di Ngamal's Digital Garden
+comments: false
 ---
 
 Halo! Ini adalah **Ngamal's Digital Garden**—ruang pribadi milik **Derry Ngamal** untuk merangkai pemikiran, mendokumentasikan proses belajar, dan menyimpan karya secara terbuka.

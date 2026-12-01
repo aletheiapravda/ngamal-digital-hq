@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics:
     provider: plausible
-  locale: en-US
+  locale: id-ID
   baseUrl: ngamal-digital-hq.pages.dev
   ignorePatterns:
     - private
@@ -16,15 +16,15 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header: Lora
+      body: Plus Jakarta Sans
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
+        light: "#FAF9F6"
         lightgray: "#e5e5e5"
         gray: "#727272"
-        darkgray: "#4e4e4e"
+        darkgray: "#2B2B2B"
         dark: "#2b2b2b"
         secondary: "#284b63"
         tertiary: "#587971"
@@ -42,9 +42,6 @@ configuration:
         textHighlight: "#b3aa0288"
   links:
     markdownLinkResolution: shortest
-  contentIndex:
-    enableSiteMap: true
-    enableRSS: true
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
@@ -197,51 +194,22 @@ plugins:
       priority: 5
       condition: not-index
   - source: "@quartz-community/comments"
-    enabled: false
+    enabled: true
     options:
       provider: giscus
-      options: {}
+      options:
+        repo: aletheiapravda/ngamal-digital-hq
+        repoId: R_kgDOWBZhMw
+        category: Ideas
+        categoryId: DIC_kwDOWBZhM84DMXM1
+        mapping: pathname
+        strict: false
+        reactionsEnabled: true
+        inputPosition: top
+        theme: light
     layout:
       position: afterBody
       priority: 10
-  - source: "@quartz-community/footer"
-    enabled: true
-    options:
-      links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
-    layout:
-      position: footer
-      priority: 50
-  - source: "@quartz-community/recent-notes"
-    enabled: false
-  - source: "@quartz-community/spacer"
-    enabled: true
-    options: {}
-    order: 25
-    layout:
-      position: left
-      priority: 25
-      display: mobile-only
-  - source: "@quartz-community/bases-page"
-    enabled: true
-    options: {}
-    order: 50
-  - source: "@quartz-community/note-properties"
-    enabled: true
-    options:
-      includeAll: false
-      includedProperties:
-        - description
-        - tags
-        - aliases
-      excludedProperties: []
-      hidePropertiesView: false
-    order: 5
-    layout:
-      position: beforeBody
-      priority: 15
-      display: all
 layout:
   groups:
     toolbar:
