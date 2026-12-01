@@ -42,7 +42,7 @@ def update_folder_index(folder, heading, intro):
         items.append(line)
 
     index_path = f"content/{folder}/index.md"
-    title_cap = "Craft" if folder == "craft" else "MindMap"
+    title_cap = {"craft": "Craft", "mindmap": "MindMap", "future-blueprint": "Future Blueprint"}.get(folder, folder.title())
     body = f"---\ntitle: {title_cap}\n---\n\n{intro}\n\n### {heading}\n" + "\n".join(items) + "\n"
     with open(index_path, "w", encoding="utf-8") as f:
         f.write(body)
@@ -57,4 +57,10 @@ update_folder_index(
     "mindmap",
     "Catatan & Konsep Aktif",
     "Jaringan catatan belajar, model mental, dan fragmen ide yang saling terhubung."
+)
+
+update_folder_index(
+    "future-blueprint",
+    "Cetak Biru & Peta Jalan Utama",
+    "Peta jalan, visi jangka panjang, dan rancangan arsitektur sistem yang sedang disiapkan untuk masa depan."
 )
