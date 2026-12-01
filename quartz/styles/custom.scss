@@ -106,3 +106,45 @@
     border-radius: 8px !important;
   }
 }
+
+/* 1. Sembunyikan tombol lipat "Explorer ⌄" ganda di sidebar kiri */
+.explorer > button.desktop-explorer,
+.explorer > button#explorer,
+.explorer h2 {
+  display: none !important;
+}
+
+/* 2. Pindahkan deretan hashtag pada daftar folder (Future Blueprint, Craft, MindMap) ke bawah judul */
+ul.section-ul > li.section-li > .section {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 0.45rem !important;
+}
+
+ul.section-ul > li.section-li > .section > .meta {
+  font-size: 0.8rem !important;
+  opacity: 0.7;
+  margin-bottom: -0.2rem !important;
+}
+
+ul.section-ul > li.section-li > .section > .desc {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+ul.section-ul > li.section-li > .section > ul.tags {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-start !important;
+  gap: 0.4rem !important;
+  width: 100% !important;
+  margin-top: 0.15rem !important;
+  padding-left: 0 !important;
+}
+
+ul.section-ul > li.section-li > .section > ul.tags > li {
+  display: inline-block !important;
+  margin: 0 !important;
+}
