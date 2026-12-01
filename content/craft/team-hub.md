@@ -8,7 +8,7 @@ tags:
 ---
 
 > **Status Proyek:** 🌿 _Budding_ — Memasuki tahap pematangan dan uji coba lapangan.<br>
-> **Akses Aplikasi:** [team-hub-1pi.pages.dev](https://pages.dev)
+> **Akses Aplikasi:** [team-hub-1pi.pages.dev](https://team-hub-1pi.pages.dev/)
 
 Setiap sistem kerja yang solid selalu berawal dari satu kebutuhan sederhana: bagaimana menyatukan koordinasi tim, alur kerja, dan data dalam satu ruang kendali yang cepat, ringan, dan dapat diakses dari mana saja. Dari pemikiran itulah **Team-Hub** lahir—sebuah _workspace_ kolaborasi tim modern yang saya rancang dan bangun dari nol menggunakan ekosistem **React, TypeScript, Vite, dan Supabase**.
 
@@ -40,7 +40,7 @@ Setelah fondasi berjalan stabil, fase kedua menjadi titik balik yang mengubah **
 Memasuki fase ketiga, pengembangan berfokus pada pematangan fitur-fitur krusial di balik layar.
 
 - **Ekspansi Kode Inti:** Berkas `src/App.tsx` kembali bertumbuh hingga melampaui **232 KB**, menandakan penambahan logika bisnis yang lebih detail, penanganan skenario lapangan yang lebih matang, dan optimalisasi performa interaksi.
-- **Iterasi Berkelanjutan:** Setiap pembaruan diuji secara bertahap dan langsung di-_deploy_ melalui Cloudflare Pages di [team-hub-1pi.pages.dev](https://pages.dev) untuk memastikan keseimbangan antara kelengkapan fitur dan kecepatan akses di berbagai perangkat.
+- **Iterasi Berkelanjutan:** Setiap pembaruan diuji secara bertahap dan langsung di-_deploy_ melalui Cloudflare Pages di [team-hub-1pi.pages.dev](https://team-hub-1pi.pages.dev/) untuk memastikan keseimbangan antara kelengkapan fitur dan kecepatan akses di berbagai perangkat.
 
 ---
 
