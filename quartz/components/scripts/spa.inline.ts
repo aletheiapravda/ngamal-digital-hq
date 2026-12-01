@@ -368,99 +368,103 @@ setTimeout(injectNgamalExplorerMenu, 150);
 
 // NGAMAL_UI_SCRIPT
 (function() {
-  const dict = {
-    id: {
-      search: "Cari",
-      home: "Home", homeSub: "Beranda utama",
-      about: "About Me", aboutSub: "Profil dan perjalanan",
-      kg: "Knowledge Graph", kgSub: "Jaringan pengetahuan",
-      proj: "Project Showcase", projSub: "Karya dan inovasi",
-      ideas: "Ideas & Insights", ideasSub: "Gagasan dan pemikiran",
-      bp: "Future Blueprint", bpSub: "Peta jalan pengembangan",
-      notes: "Digital Notes", notesSub: "Catatan dan dokumentasi",
-      contact: "Contact", contactSub: "Hubungi saya"
-    },
-    en: {
-      search: "Search",
-      home: "Home", homeSub: "Main dashboard",
-      about: "About Me", aboutSub: "Profile & journey",
-      kg: "Knowledge Graph", kgSub: "Knowledge network",
-      proj: "Project Showcase", projSub: "Works & innovations",
-      ideas: "Ideas & Insights", ideasSub: "Thoughts & reflections",
-      bp: "Future Blueprint", bpSub: "Development roadmap",
-      notes: "Digital Notes", notesSub: "Notes & documentation",
-      contact: "Contact", contactSub: "Get in touch"
-    }
-  };
-
   function getLang() {
+    const match = document.cookie.match(/googtrans=\/id\/(en|id)/);
+    if (match) return match[1];
     return localStorage.getItem("ngamal-lang") || "id";
   }
 
-  function applyLang(lang) {
-    const t = dict[lang] || dict.id;
+  function setTranslateCookie(lang) {
+    const val = lang === "en" ? "/id/en" : "/id/id";
+    document.cookie = "googtrans=" + val + "; path=/";
+    document.cookie = "googtrans=" + val + "; path=/; domain=" + location.hostname;
+    localStorage.setItem("ngamal-lang", lang);
+  }
+
+  function triggerGoogleTranslate(lang) {
+    const select = document.querySelector("select.goog-te-combo") as HTMLSelectElement | null;
+    if (select) {
+      select.value = lang;
+      select.dispatchEvent(new Event("change"));
+      return true;
+    }
+    return false;
+  }
+
+  function loadGoogleTranslateEngine() {
+    if (!document.getElementById("google_translate_element")) {
+      const div = document.createElement("div");
+      div.id = "google_translate_element";
+      div.style.display = "none";
+      document.body.appendChild(div);
+    }
+    if (!(window as any).googleTranslateElementInit) {
+      (window as any).googleTranslateElementInit = function() {
+        new (window as any).google.translate.TranslateElement(
+          { pageLanguage: "id", includedLanguages: "en,id", autoDisplay: false },
+          "google_translate_element"
+        );
+        const current = getLang();
+        if (current === "en") {
+          setTimeout(() => triggerGoogleTranslate("en"), 400);
+        }
+      };
+      const s = document.createElement("script");
+      s.src = "https://google.com";
+      s.async = true;
+      document.body.appendChild(s);
+    }
+  }
+
+  function updateButtonLabel(lang: string) {
     document.querySelectorAll(".ngamal-lang-toggle").forEach(btn => {
-      btn.textContent = lang === "id" ? "ID / EN" : "EN / ID";
-      btn.title = lang === "id" ? "Bahasa Indonesia (Klik untuk English)" : "English (Click for Bahasa Indonesia)";
-    });
-    document.querySelectorAll(".search-button p").forEach(p => { p.textContent = t.search; });
-    const map = {
-      "home": [t.home, t.homeSub],
-      "about": [t.about, t.aboutSub],
-      "kg": [t.kg, t.kgSub],
-      "proj": [t.proj, t.projSub],
-      "ideas": [t.ideas, t.ideasSub],
-      "bp": [t.bp, t.bpSub],
-      "notes": [t.notes, t.notesSub],
-      "contact": [t.contact, t.contactSub]
-    };
-    Object.keys(map).forEach(k => {
-      document.querySelectorAll('[data-ngamal-key="' + k + '"] .ngamal-sb-title').forEach(el => el.textContent = map[k][0]);
-      document.querySelectorAll('[data-ngamal-key="' + k + '"] .ngamal-sb-sub').forEach(el => el.textContent = map[k][1]);
+      btn.textContent = lang === "en" ? "EN / ID" : "ID / EN";
+      btn.setAttribute("title", lang === "en" ? "English Active (Click for Bahasa Indonesia)" : "Bahasa Indonesia Aktif (Klik untuk English)");
     });
   }
 
   function initNgamalUI() {
+    loadGoogleTranslateEngine();
     const lang = getLang();
-    const t = dict[lang] || dict.id;
 
-    // 1. Sisipkan tombol ID / EN sejajar di antara Pencarian dan Gelap/Terang
     document.querySelectorAll(".sidebar.left .darkmode").forEach(dm => {
-      if (!dm.parentElement.querySelector(".ngamal-lang-toggle")) {
+      if (dm.parentElement && !dm.parentElement.querySelector(".ngamal-lang-toggle")) {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "ngamal-lang-toggle";
-        btn.textContent = lang === "id" ? "ID / EN" : "EN / ID";
+        btn.textContent = lang === "en" ? "EN / ID" : "ID / EN";
         btn.addEventListener("click", (e) => {
           e.preventDefault();
           e.stopPropagation();
           const next = getLang() === "id" ? "en" : "id";
-          localStorage.setItem("ngamal-lang", next);
-          applyLang(next);
+          setTranslateCookie(next);
+          updateButtonLabel(next);
+          if (!triggerGoogleTranslate(next)) {
+            location.reload();
+          }
         });
         dm.parentElement.insertBefore(btn, dm);
       }
     });
 
-    // 2. Render Menu Sidebar Dropdown EXPLORE
     const html = `
     <div class="ngamal-sb-list">
-      <a href="/" data-ngamal-key="home" class="ngamal-sb-link"><span class="ngamal-sb-title">${t.home}</span><span class="ngamal-sb-sub">${t.homeSub}</span></a>
-      <a href="/about" data-ngamal-key="about" class="ngamal-sb-link"><span class="ngamal-sb-title">${t.about}</span><span class="ngamal-sb-sub">${t.aboutSub}</span></a>
+      <a href="/" class="ngamal-sb-link"><span class="ngamal-sb-title">Home</span><span class="ngamal-sb-sub">Beranda utama</span></a>
+      <a href="/about" class="ngamal-sb-link"><span class="ngamal-sb-title">About Me</span><span class="ngamal-sb-sub">Profil dan perjalanan</span></a>
       <div class="ngamal-sb-divider"></div>
       <button type="button" class="ngamal-sb-dropdown-btn" aria-expanded="true">
         <span>EXPLORE</span>
         <svg class="ngamal-sb-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
       </button>
       <div class="ngamal-sb-dropdown-panel">
-        <a href="/mindmap/" data-ngamal-key="kg" class="ngamal-sb-link"><span class="ngamal-sb-title">${t.kg}</span><span class="ngamal-sb-sub">${t.kgSub}</span></a>
-        <a href="/craft/" data-ngamal-key="proj" class="ngamal-sb-link"><span class="ngamal-sb-title">${t.proj}</span><span class="ngamal-sb-sub">${t.projSub}</span></a>
-        <a href="/mindmap/konsep-second-brain" data-ngamal-key="ideas" class="ngamal-sb-link"><span class="ngamal-sb-title">${t.ideas}</span><span class="ngamal-sb-sub">${t.ideasSub}</span></a>
-        <a href="/future-blueprint/" data-ngamal-key="bp" class="ngamal-sb-link"><span class="ngamal-sb-title">${t.bp}</span><span class="ngamal-sb-sub">${t.bpSub}</span></a>
-        <a href="/craft/membangun-taman-digital" data-ngamal-key="notes" class="ngamal-sb-link"><span class="ngamal-sb-title">${t.notes}</span><span class="ngamal-sb-sub">${t.notesSub}</span></a>
+        <a href="/mindmap/" class="ngamal-sb-link"><span class="ngamal-sb-title">Knowledge Graph</span><span class="ngamal-sb-sub">Jaringan pengetahuan</span></a>
+        <a href="/craft/" class="ngamal-sb-link"><span class="ngamal-sb-title">Project Showcase</span><span class="ngamal-sb-sub">Karya dan inovasi</span></a>
+        <a href="/mindmap/konsep-second-brain" class="ngamal-sb-link"><span class="ngamal-sb-title">Ideas &amp; Insights</span><span class="ngamal-sb-sub">Gagasan dan pemikiran</span></a>
+        <a href="/future-blueprint/" class="ngamal-sb-link"><span class="ngamal-sb-title">Future Blueprint</span><span class="ngamal-sb-sub">Peta jalan pengembangan</span></a>
+        <a href="/craft/membangun-taman-digital" class="ngamal-sb-link"><span class="ngamal-sb-title">Digital Notes</span><span class="ngamal-sb-sub">Catatan dan dokumentasi</span></a>
       </div>
       <div class="ngamal-sb-divider"></div>
-      <a href="/about#terhubung-dengan-saya" data-ngamal-key="contact" class="ngamal-sb-link"><span class="ngamal-sb-title">${t.contact}</span><span class="ngamal-sb-sub">${t.contactSub}</span></a>
+      <a href="/about#terhubung-dengan-saya" class="ngamal-sb-link"><span class="ngamal-sb-title">Contact</span><span class="ngamal-sb-sub">Hubungi saya</span></a>
     </div>`;
 
     document.querySelectorAll(".explorer-content").forEach(el => {
@@ -480,10 +484,13 @@ setTimeout(injectNgamalExplorerMenu, 150);
       }
     });
 
-    applyLang(lang);
+    updateButtonLabel(lang);
+    if (lang === "en") {
+      setTimeout(() => triggerGoogleTranslate("en"), 350);
+    }
   }
 
   document.addEventListener("nav", initNgamalUI);
   window.addEventListener("DOMContentLoaded", initNgamalUI);
-  setTimeout(initNgamalUI, 100);
+  setTimeout(initNgamalUI, 150);
 })();

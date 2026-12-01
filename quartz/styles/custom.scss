@@ -239,3 +239,22 @@ button.reader-mode,
 .ngamal-lang-toggle:hover {
   background-color: rgba(128, 128, 128, 0.12) !important;
 }
+
+
+/* Sembunyikan banner/widget bawaan Google Translate agar tampilan tetap bersih */
+.goog-te-banner-frame.skiptranslate,
+iframe.skiptranslate,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+#goog-gt-tt,
+.goog-te-balloon-frame,
+#google_translate_element {
+  display: none !important;
+}
+body {
+  top: 0px !important;
+  position: static !important;
+}
+font {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
