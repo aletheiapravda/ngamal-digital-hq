@@ -370,7 +370,7 @@ setTimeout(injectNgamalExplorerMenu, 150);
 (function() {
   function initNgamalSidebar() {
 
-  document.querySelectorAll(".page-listing").forEach(listing => {
+  document.querySelectorAll(".center ul.section-ul").forEach(ul => { const listing = ul.parentElement; if (!listing) return;
     if (listing.querySelector(".ngamal-folder-all-tags")) return;
     const tagLinks = listing.querySelectorAll("ul.section-ul ul.tags a");
     if (!tagLinks.length) return;

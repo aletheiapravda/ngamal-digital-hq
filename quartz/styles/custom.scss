@@ -386,11 +386,12 @@ button.reader-mode {
 }
 
 /* NGAMAL_FOLDER_TAGS_ONLY */
-.page-listing > p {
-  display: none !important;
-}
-
-.page-listing > ul.section-ul {
+.center .page-listing > p,
+.center ul.section-ul,
+article + .page-listing > p,
+article + .page-listing > ul.section-ul,
+.popover-hint > .page-listing > p,
+.popover-hint > .page-listing > ul.section-ul {
   display: none !important;
 }
 
@@ -405,7 +406,7 @@ button.reader-mode {
 }
 
 .ngamal-folder-tags-label {
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--gray);
   margin-right: 0.35rem;
@@ -414,7 +415,7 @@ button.reader-mode {
 .ngamal-folder-tag-pill {
   display: inline-flex !important;
   align-items: center;
-  padding: 0.25rem 0.65rem;
+  padding: 0.26rem 0.68rem;
   border-radius: 999px;
   font-size: 0.78rem;
   font-weight: 500;
@@ -426,6 +427,6 @@ button.reader-mode {
 }
 
 .ngamal-folder-tag-pill:hover {
-  background-color: rgba(128, 128, 128, 0.2) !important;
+  background-color: rgba(128, 128, 128, 0.22) !important;
   transform: translateY(-1px);
 }
