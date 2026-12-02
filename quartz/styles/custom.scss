@@ -441,9 +441,28 @@ body[data-slug="notes/index"] .page-listing > p {
 
 @media all and (min-width: 801px) {
   .sidebar.right {
-    max-height: calc(100vh - 2rem) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    top: 1.25rem !important;
+    gap: 0.75rem !important;
+    max-height: calc(100vh - 2.5rem) !important;
+  }
+  .sidebar.right .graph > h3,
+  .sidebar.right .toc > button,
+  .sidebar.right .backlinks > h3 {
+    margin-bottom: 0.35rem !important;
+  }
+  .sidebar.right .graph > .graph-outer {
+    height: 150px !important;
+  }
+  .sidebar.right .toc {
+    max-height: 32vh !important;
     overflow-y: auto !important;
-    padding-bottom: 2.5rem !important;
+    scrollbar-width: thin;
+  }
+  .sidebar.right .backlinks {
+    max-height: 25vh !important;
+    overflow-y: auto !important;
     scrollbar-width: thin;
   }
 }
