@@ -18,6 +18,9 @@ Di tengah luasnya tantangan kesejahteraan sosial di Manggarai Barat, data **Pote
 
 Dari masalah nyata inilah **SI-INUK (Sistem Integrasi Navigasi Unit Kesejahteraan Sosial)** lahir—sebuah proyek yang awalnya saya rancang untuk memenuhi tugas **Aktualisasi Pelatihan Dasar (Latsar) CPNS Golongan III Angkatan 4 Tahun 2026** (periode **Agustus hingga Oktober 2026**), dan kini telah bertransformasi menjadi sistem informasi matang yang berstatus **Evergreen**.
 
+
+> 📖 **Baca Kisah Lengkap di Balik Layar:** [[craft/refleksi-perjalanan-aktualisasi-si-inuk|Catatan Reflektif Perjalanan Aktualisasi: Dari Penugasan Hingga Terwujudnya SI-INUK]]
+
 ---
 
 ### Suka Duka Pemula: Belajar Pemrograman Sambil Praktik dari Nol
