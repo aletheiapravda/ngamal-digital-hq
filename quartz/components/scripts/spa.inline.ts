@@ -455,3 +455,22 @@ setTimeout(injectNgamalExplorerMenu, 150);
   window.addEventListener("DOMContentLoaded", initNgamalSidebar);
   setTimeout(initNgamalSidebar, 150);
 })();
+
+
+// NGAMAL_GLOBAL_GRAPH_BTN
+function bindOpenGlobalGraphBtn() {
+  const btn = document.getElementById("ngamal-open-global-graph");
+  if (!btn || btn.dataset.bound === "1") return;
+  btn.dataset.bound = "1";
+  btn.addEventListener("click", (e) => {
+    e.preventDefault();
+    const graphBtn = document.querySelector(".global-graph-icon, .graph button") as HTMLElement | null;
+    if (graphBtn) {
+      graphBtn.click();
+    } else {
+      window.dispatchEvent(new KeyboardEvent("keydown", { key: "g", ctrlKey: true }));
+    }
+  });
+}
+bindOpenGlobalGraphBtn();
+document.addEventListener("nav", bindOpenGlobalGraphBtn);
