@@ -21,6 +21,10 @@ Dari masalah nyata inilah **SI-INUK (Sistem Integrasi Navigasi Unit Kesejahteraa
 
 > 📖 **Baca Kisah Lengkap di Balik Layar:** [[notes/refleksi-perjalanan-aktualisasi-si-inuk|Catatan Reflektif Perjalanan Aktualisasi: Dari Penugasan Hingga Terwujudnya SI-INUK]]
 
+
+![Tampilan Dasbor Statistik & Peta Persebaran SI-INUK](/assets/dashboard-si-inuk.png)
+*Tampilan Dasbor Utama SI-INUK — Menampilkan statistik layanan, peta persebaran spasial, dan rekap data Lembaga Kesejahteraan Sosial (LKS) Kabupaten Manggarai Barat.*
+
 ---
 
 ### Suka Duka Pemula: Belajar Pemrograman Sambil Praktik dari Nol
