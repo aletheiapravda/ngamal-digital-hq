@@ -5,6 +5,7 @@ title: Project Showcase
 Daftar karya, aplikasi yang sedang dibangun, serta dokumentasi rekayasa di balik layar.
 
 ### Proyek & Eksplorasi Utama
+- [[craft/catatan-reflektif-proses-digital-garden|Dari Pemula ke Full-Stack: Catatan Reflektif Merakit Taman Digital & PIN DINSOSP3A]] *(🌳 Evergreen)* — [Live Demo](https://pin-dinsosp3a.pages.dev/)
 - [[craft/membangun-taman-digital|Membangun Ngamal's Digital Garden: Merancang Rumah Digital dari Nol]] *(🌳 Evergreen)*
 - [[craft/pin-dinsosp3a-progres-50|PIN DINSOSP3A (Progres 50%): Kerangka Aplikasi Siap & Agenda Pengisian Data Lintas Bidang]] *(🌿 Budding)* — [Live Demo](https://pin-dinsosp3a.pages.dev/)
 - [[craft/pin-dinsosp3a|PIN DINSOSP3A: Peta Informasi Publik & Pemetaan Spasial 12 Kecamatan Manggarai Barat]] *(🌱 Seedling)*
