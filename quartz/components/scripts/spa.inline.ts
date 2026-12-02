@@ -348,7 +348,7 @@ function injectNgamalExplorerMenu() {
     <div class="ngamal-sb-section">EXPLORE</div>
     <a href="/knowledge-graph" class="ngamal-sb-link"><span class="ngamal-sb-title">Knowledge Graph</span><span class="ngamal-sb-sub">Jaringan pengetahuan</span></a>
     <a href="/craft/" class="ngamal-sb-link"><span class="ngamal-sb-title">Project Showcase</span><span class="ngamal-sb-sub">Karya dan inovasi</span></a>
-    <a href="/knowledge-graph" class="ngamal-sb-link"><span class="ngamal-sb-title">Ideas &amp; Insights</span><span class="ngamal-sb-sub">Gagasan dan pemikiran</span></a>
+    <a href="/mindmap/" class="ngamal-sb-link"><span class="ngamal-sb-title">Ideas &amp; Insights</span><span class="ngamal-sb-sub">Gagasan dan pemikiran</span></a>
     <a href="/future-blueprint/" class="ngamal-sb-link"><span class="ngamal-sb-title">Future Blueprint</span><span class="ngamal-sb-sub">Peta jalan pengembangan</span></a>
     <a href="/notes/" class="ngamal-sb-link"><span class="ngamal-sb-title">Digital Notes</span><span class="ngamal-sb-sub">Catatan dan dokumentasi</span></a>
     <div class="ngamal-sb-divider"></div>
@@ -425,7 +425,7 @@ setTimeout(injectNgamalExplorerMenu, 150);
       <div class="ngamal-sb-dropdown-panel">
         <a href="/knowledge-graph" class="ngamal-sb-link"><span class="ngamal-sb-title">Knowledge Graph</span><span class="ngamal-sb-sub">Jaringan pengetahuan</span></a>
         <a href="/craft/" class="ngamal-sb-link"><span class="ngamal-sb-title">Project Showcase</span><span class="ngamal-sb-sub">Karya dan inovasi</span></a>
-        <a href="/knowledge-graph" class="ngamal-sb-link"><span class="ngamal-sb-title">Ideas &amp; Insights</span><span class="ngamal-sb-sub">Gagasan dan pemikiran</span></a>
+        <a href="/mindmap/" class="ngamal-sb-link"><span class="ngamal-sb-title">Ideas &amp; Insights</span><span class="ngamal-sb-sub">Gagasan dan pemikiran</span></a>
         <a href="/future-blueprint/" class="ngamal-sb-link"><span class="ngamal-sb-title">Future Blueprint</span><span class="ngamal-sb-sub">Peta jalan pengembangan</span></a>
         <a href="/notes/" class="ngamal-sb-link"><span class="ngamal-sb-title">Digital Notes</span><span class="ngamal-sb-sub">Catatan dan dokumentasi</span></a>
       </div>
@@ -455,22 +455,3 @@ setTimeout(injectNgamalExplorerMenu, 150);
   window.addEventListener("DOMContentLoaded", initNgamalSidebar);
   setTimeout(initNgamalSidebar, 150);
 })();
-
-
-// NGAMAL_GLOBAL_GRAPH_BTN
-function bindOpenGlobalGraphBtn() {
-  const btn = document.getElementById("ngamal-open-global-graph");
-  if (!btn || btn.dataset.bound === "1") return;
-  btn.dataset.bound = "1";
-  btn.addEventListener("click", (e) => {
-    e.preventDefault();
-    const graphBtn = document.querySelector(".global-graph-icon, .graph button") as HTMLElement | null;
-    if (graphBtn) {
-      graphBtn.click();
-    } else {
-      window.dispatchEvent(new KeyboardEvent("keydown", { key: "g", ctrlKey: true }));
-    }
-  });
-}
-bindOpenGlobalGraphBtn();
-document.addEventListener("nav", bindOpenGlobalGraphBtn);

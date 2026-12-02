@@ -9,12 +9,6 @@ tags:
 
 > **Jaringan Pengetahuan Terpadu:** Halaman ini memetakan bagaimana seluruh ide, cetak biru, catatan refleksi, dan karya aplikasi di **Ngamal's Digital Garden** saling terhubung satu sama lain.
 
-<div style="margin: 1.2rem 0;">
-  <button id="ngamal-open-global-graph" type="button" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.55rem 1rem;border-radius:8px;border:1px solid rgba(128,128,128,0.3);background:rgba(128,128,128,0.12);color:inherit;font-weight:600;cursor:pointer;">
-    🕸️ Buka Peta Grafik Interaktif Layar Penuh
-  </button>
-</div>
-
 ---
 
 ### Peta Keterkaitan Lintas Kategori
