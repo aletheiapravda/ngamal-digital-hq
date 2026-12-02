@@ -393,10 +393,11 @@ setTimeout(injectNgamalExplorerMenu, 150);
       wrap.appendChild(label);
 
       seen.forEach((href, text) => {
+        const cleanTag = text.replace(/^#/, "").trim();
         const pill = document.createElement("a");
-        pill.href = href;
+        pill.href = "/tags/" + cleanTag;
         pill.className = "ngamal-folder-tag-pill";
-        pill.textContent = text.startsWith("#") ? text : "#" + text;
+        pill.textContent = "#" + cleanTag;
         wrap.appendChild(pill);
       });
 

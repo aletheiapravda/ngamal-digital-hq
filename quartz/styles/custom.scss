@@ -386,12 +386,13 @@ button.reader-mode {
 }
 
 /* NGAMAL_FOLDER_TAGS_ONLY */
-.center .page-listing > p,
-.center ul.section-ul,
-article + .page-listing > p,
-article + .page-listing > ul.section-ul,
-.popover-hint > .page-listing > p,
-.popover-hint > .page-listing > ul.section-ul {
+/* Sembunyikan daftar ganda HANYA pada halaman folder utama (bukan pada halaman /tags/) */
+body[data-slug="craft/index"] .center ul.section-ul,
+body[data-slug="craft/index"] .page-listing > p,
+body[data-slug="mindmap/index"] .center ul.section-ul,
+body[data-slug="mindmap/index"] .page-listing > p,
+body[data-slug="future-blueprint/index"] .center ul.section-ul,
+body[data-slug="future-blueprint/index"] .page-listing > p {
   display: none !important;
 }
 
@@ -423,10 +424,11 @@ article + .page-listing > ul.section-ul,
   background-color: rgba(128, 128, 128, 0.1) !important;
   color: var(--secondary) !important;
   border: 1px solid rgba(128, 128, 128, 0.2);
+  cursor: pointer !important;
   transition: background-color 0.15s ease, transform 0.12s ease;
 }
 
 .ngamal-folder-tag-pill:hover {
-  background-color: rgba(128, 128, 128, 0.22) !important;
+  background-color: rgba(128, 128, 128, 0.24) !important;
   transform: translateY(-1px);
 }
