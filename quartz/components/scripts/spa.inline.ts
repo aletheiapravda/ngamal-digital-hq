@@ -338,80 +338,53 @@ if (!customElements.get("route-announcer")) {
   )
 }
 
-// Render menu navigasi kustom Ngamal's Digital Garden di dalam Explorer
-function injectNgamalExplorerMenu() {
-  const menuHTML = `
-  <div class="ngamal-sb-list">
-    <a href="/" class="ngamal-sb-link"><span class="ngamal-sb-title">Home</span><span class="ngamal-sb-sub">Beranda utama</span></a>
-    <a href="/about" class="ngamal-sb-link"><span class="ngamal-sb-title">About</span><span class="ngamal-sb-sub">Profil dan perjalanan</span></a>
-    <div class="ngamal-sb-divider"></div>
-    <div class="ngamal-sb-section">EXPLORE</div>
-    <a href="/knowledge-graph" class="ngamal-sb-link"><span class="ngamal-sb-title">Knowledge Graph</span><span class="ngamal-sb-sub">Jaringan pengetahuan</span></a>
-    <a href="/craft/" class="ngamal-sb-link"><span class="ngamal-sb-title">Project Showcase</span><span class="ngamal-sb-sub">Karya dan inovasi</span></a>
-    <a href="/mindmap/" class="ngamal-sb-link"><span class="ngamal-sb-title">Ideas &amp; Insights</span><span class="ngamal-sb-sub">Gagasan dan pemikiran</span></a>
-    <a href="/future-blueprint/" class="ngamal-sb-link"><span class="ngamal-sb-title">Future Blueprint</span><span class="ngamal-sb-sub">Peta jalan pengembangan</span></a>
-    <a href="/notes/" class="ngamal-sb-link"><span class="ngamal-sb-title">Digital Notes</span><span class="ngamal-sb-sub">Catatan dan dokumentasi</span></a>
-    <div class="ngamal-sb-divider"></div>
-    <a href="/about#terhubung-dengan-saya" class="ngamal-sb-link"><span class="ngamal-sb-title">Contact</span><span class="ngamal-sb-sub">Hubungi saya</span></a>
-  </div>`;
-
-  document.querySelectorAll(".explorer-content").forEach((el) => {
-    if (!el.querySelector(".ngamal-sb-list")) {
-      el.insertAdjacentHTML("afterbegin", menuHTML);
-    }
-  });
-}
-
-document.addEventListener("nav", injectNgamalExplorerMenu);
-window.addEventListener("DOMContentLoaded", injectNgamalExplorerMenu);
-setTimeout(injectNgamalExplorerMenu, 150);
-
 // NGAMAL_UI_SCRIPT
-(function() {
+;(function () {
   function initNgamalSidebar() {
+    document.querySelectorAll(".center ul.section-ul").forEach((ul) => {
+      const listing = ul.parentElement
+      if (!listing) return
+      if (listing.querySelector(".ngamal-folder-all-tags")) return
+      const tagLinks = listing.querySelectorAll("ul.section-ul ul.tags a")
+      if (!tagLinks.length) return
 
-  document.querySelectorAll(".center ul.section-ul").forEach(ul => { const listing = ul.parentElement; if (!listing) return;
-    if (listing.querySelector(".ngamal-folder-all-tags")) return;
-    const tagLinks = listing.querySelectorAll("ul.section-ul ul.tags a");
-    if (!tagLinks.length) return;
+      const seen = new Set<string>()
+      tagLinks.forEach((a) => {
+        const text = a.textContent.trim()
+        const href = a.getAttribute("href")
+        if (text && href && !seen.has(text)) {
+          seen.add(text)
+        }
+      })
 
-    const seen = new Map();
-    tagLinks.forEach(a => {
-      const text = a.textContent.trim();
-      const href = a.getAttribute("href");
-      if (text && href && !seen.has(text)) {
-        seen.set(text, href);
+      if (seen.size > 0) {
+        const wrap = document.createElement("div")
+        wrap.className = "ngamal-folder-all-tags"
+        const label = document.createElement("span")
+        label.className = "ngamal-folder-tags-label"
+        label.textContent = "Topik & Tag:"
+        wrap.appendChild(label)
+
+        seen.forEach((text) => {
+          const cleanTag = text.replace(/^#/, "").trim()
+          const pill = document.createElement("a")
+          pill.href = "/tags/" + cleanTag
+          pill.className = "ngamal-folder-tag-pill"
+          pill.textContent = "#" + cleanTag
+          wrap.appendChild(pill)
+        })
+
+        listing.appendChild(wrap)
       }
-    });
+    })
 
-    if (seen.size > 0) {
-      const wrap = document.createElement("div");
-      wrap.className = "ngamal-folder-all-tags";
-      const label = document.createElement("span");
-      label.className = "ngamal-folder-tags-label";
-      label.textContent = "Topik & Tag:";
-      wrap.appendChild(label);
-
-      seen.forEach((href, text) => {
-        const cleanTag = text.replace(/^#/, "").trim();
-        const pill = document.createElement("a");
-        pill.href = "/tags/" + cleanTag;
-        pill.className = "ngamal-folder-tag-pill";
-        pill.textContent = "#" + cleanTag;
-        wrap.appendChild(pill);
-      });
-
-      listing.appendChild(wrap);
-    }
-  });
-
-
-  document.querySelectorAll(".sidebar.left .page-title a").forEach(a => {
-    if (!a.dataset.avatarAdded) {
-      a.dataset.avatarAdded = "true";
-      a.innerHTML = "<span class=\"ngamal-brand-row\"><img src=\"/assets/derry-profile.png\" alt=\"Derry Ngamal\" class=\"ngamal-brand-avatar\" /><span class=\"ngamal-title-stack\"><span>Ngamal's</span><span>Digital</span><span>Garden</span></span></span>";
-    }
-  });
+    document.querySelectorAll<HTMLAnchorElement>(".sidebar.left .page-title a").forEach((a) => {
+      if (!a.dataset.avatarAdded) {
+        a.dataset.avatarAdded = "true"
+        a.innerHTML =
+          '<span class="ngamal-brand-row"><img src="/assets/derry-profile.png" alt="Derry Ngamal" class="ngamal-brand-avatar" /><span class="ngamal-title-stack"><span>Ngamal\'s</span><span>Digital</span><span>Garden</span></span></span>'
+      }
+    })
 
     const html = `
     <div class="ngamal-sb-list">
@@ -431,27 +404,27 @@ setTimeout(injectNgamalExplorerMenu, 150);
       </div>
       <div class="ngamal-sb-divider"></div>
       <a href="/about#terhubung-dengan-saya" class="ngamal-sb-link"><span class="ngamal-sb-title">Contact</span><span class="ngamal-sb-sub">Hubungi saya</span></a>
-    </div>`;
+    </div>`
 
-    document.querySelectorAll(".explorer-content").forEach(el => {
-      const existing = el.querySelector(".ngamal-sb-list");
-      if (existing) existing.remove();
-      el.insertAdjacentHTML("afterbegin", html);
-      const btn = el.querySelector(".ngamal-sb-dropdown-btn");
-      const panel = el.querySelector(".ngamal-sb-dropdown-panel");
+    document.querySelectorAll(".explorer-content").forEach((el) => {
+      const existing = el.querySelector(".ngamal-sb-list")
+      if (existing) existing.remove()
+      el.insertAdjacentHTML("afterbegin", html)
+      const btn = el.querySelector(".ngamal-sb-dropdown-btn")
+      const panel = el.querySelector(".ngamal-sb-dropdown-panel")
       if (btn && panel) {
         btn.addEventListener("click", (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          const isOpen = btn.getAttribute("aria-expanded") === "true";
-          btn.setAttribute("aria-expanded", String(!isOpen));
-          panel.classList.toggle("is-collapsed", isOpen);
-        });
+          e.preventDefault()
+          e.stopPropagation()
+          const isOpen = btn.getAttribute("aria-expanded") === "true"
+          btn.setAttribute("aria-expanded", String(!isOpen))
+          panel.classList.toggle("is-collapsed", isOpen)
+        })
       }
-    });
+    })
   }
 
-  document.addEventListener("nav", initNgamalSidebar);
-  window.addEventListener("DOMContentLoaded", initNgamalSidebar);
-  setTimeout(initNgamalSidebar, 150);
-})();
+  document.addEventListener("nav", initNgamalSidebar)
+  window.addEventListener("DOMContentLoaded", initNgamalSidebar)
+  setTimeout(initNgamalSidebar, 150)
+})()
