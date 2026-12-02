@@ -371,9 +371,9 @@ setTimeout(injectNgamalExplorerMenu, 150);
   function initNgamalSidebar() {
 
   document.querySelectorAll(".sidebar.left .page-title a").forEach(a => {
-    if (!a.dataset.stacked) {
-      a.dataset.stacked = "true";
-      a.innerHTML = "<span class=\"ngamal-title-stack\"><span>Ngamal's</span><span>Digital</span><span>Garden</span></span>";
+    if (!a.dataset.avatarAdded) {
+      a.dataset.avatarAdded = "true";
+      a.innerHTML = "<span class=\"ngamal-brand-row\"><img src=\"/assets/derry-profile.png\" alt=\"Derry Ngamal\" class=\"ngamal-brand-avatar\" /><span class=\"ngamal-title-stack\"><span>Ngamal's</span><span>Digital</span><span>Garden</span></span></span>";
     }
   });
 

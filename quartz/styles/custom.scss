@@ -354,3 +354,33 @@ button.reader-mode {
     scrollbar-width: thin;
   }
 }
+
+/* Foto Profil Berdampingan dengan Judul 3 Baris di Atas Bilah Pencarian */
+.ngamal-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ngamal-brand-avatar {
+  width: 58px !important;
+  height: 68px !important;
+  object-fit: cover !important;
+  object-position: center top !important;
+  border-radius: 10px !important;
+  flex-shrink: 0 !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18) !important;
+  border: 1.5px solid rgba(128, 128, 128, 0.25) !important;
+  margin: 0 !important;
+}
+
+@media all and (max-width: 800px) {
+  .ngamal-brand-row {
+    gap: 0.5rem;
+  }
+  .ngamal-brand-avatar {
+    width: 30px !important;
+    height: 30px !important;
+    border-radius: 50% !important;
+  }
+}
