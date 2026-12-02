@@ -50,6 +50,8 @@ Ketika aplikasi seperti **SI-INUK**, **PIN DINSOSP3A**, dan **Team-Hub** masing-
 #### Dari Benih Gagasan Menuju Kenyataan
 Saat ini, visi penyatuan ini masih berada pada tahap **benih gagasan (*Seedling*)**. Namun, dengan merancang setiap aplikasi sejak awal menggunakan fondasi teknologi modern yang seragam dan berbasis *cloud*, proses penggabungan menuju satu portal resmi dinas di masa depan akan jauh lebih ringan, terstruktur, dan berkelanjutan.
 
+> 📐 **Lihat Rancangan Teknis & Peta Jalannya:** [[future-blueprint/blueprint-portal-resmi-dinas|Future Blueprint: Portal Resmi Terpadu Dinas sebagai Rumah Besar Ekosistem Digital]]
+
 ---
 
 Kembali ke [[mindmap/index|Ideas & Insights]] atau telusuri seluruh aplikasi di [[craft/index|Project Showcase]].

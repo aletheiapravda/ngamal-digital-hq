@@ -6,4 +6,5 @@ Peta jalan, visi jangka panjang, dan rancangan arsitektur sistem yang sedang dis
 
 ### Cetak Biru & Peta Jalan Utama
 - [[future-blueprint/blueprint-pin-dinsosp3a|Future Blueprint: Peta Jalan Pengembangan PIN DINSOSP3A]]
+- [[future-blueprint/blueprint-portal-resmi-dinas|Future Blueprint: Portal Resmi Terpadu Dinas sebagai Rumah Besar Ekosistem Digital]] *(🌱 Seedling)*
 - [[future-blueprint/blueprint-si-inuk|Future Blueprint: Peta Jalan Ekosistem Terpadu SI-INUK]]
