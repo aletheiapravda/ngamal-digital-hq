@@ -370,6 +370,41 @@ setTimeout(injectNgamalExplorerMenu, 150);
 (function() {
   function initNgamalSidebar() {
 
+  document.querySelectorAll(".page-listing").forEach(listing => {
+    if (listing.querySelector(".ngamal-folder-all-tags")) return;
+    const tagLinks = listing.querySelectorAll("ul.section-ul ul.tags a");
+    if (!tagLinks.length) return;
+
+    const seen = new Map();
+    tagLinks.forEach(a => {
+      const text = a.textContent.trim();
+      const href = a.getAttribute("href");
+      if (text && href && !seen.has(text)) {
+        seen.set(text, href);
+      }
+    });
+
+    if (seen.size > 0) {
+      const wrap = document.createElement("div");
+      wrap.className = "ngamal-folder-all-tags";
+      const label = document.createElement("span");
+      label.className = "ngamal-folder-tags-label";
+      label.textContent = "Topik & Tag:";
+      wrap.appendChild(label);
+
+      seen.forEach((href, text) => {
+        const pill = document.createElement("a");
+        pill.href = href;
+        pill.className = "ngamal-folder-tag-pill";
+        pill.textContent = text.startsWith("#") ? text : "#" + text;
+        wrap.appendChild(pill);
+      });
+
+      listing.appendChild(wrap);
+    }
+  });
+
+
   document.querySelectorAll(".sidebar.left .page-title a").forEach(a => {
     if (!a.dataset.avatarAdded) {
       a.dataset.avatarAdded = "true";
