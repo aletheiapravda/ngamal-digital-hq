@@ -35,6 +35,19 @@ Alih-alih mengganti aplikasi yang sudah berjalan, portal utama bertindak sebagai
 
 ---
 
+### Rincian Struktur Isi Portal Berdasarkan Kelompok Pengguna
+
+Agar gerbang tunggal (*Single Gateway*) ini efektif dan tidak membingungkan pengunjung, seluruh isian portal dipetakan secara spesifik sesuai kebutuhan tiga kelompok pengguna utama:
+
+| Kelompok Pengguna | Kanal / Modul | Rincian Isi & Fitur Utama |
+| :--- | :--- | :--- |
+| **Masyarakat Umum** | **Beranda & Layanan Publik** | Profil dinas, tugas fungsi 4 bidang (Rehabilitasi Sosial, Linjamsos, Dayasos, PPPA), katalog syarat & SOP layanan (rekomendasi DTKS/DTSEN, alat bantu disabilitas, adopsi, perlindungan perempuan & anak), kanal pengaduan, berita kegiatan, serta dokumen keterbukaan informasi (PPID). |
+| **Publik & Pimpinan** | **Modul [[craft/pin-dinsosp3a-progres-50\|PIN DINSOSP3A]]** | Peta interaktif 12 kecamatan Kabupaten Manggarai Barat yang menampilkan sebaran program, penyaluran bantuan sosial, dan kegiatan pendampingan hingga tingkat desa/kelurahan beserta ringkasan statistik kinerja *real-time*. |
+| **Mitra Sosial (LKS & PSKS)** | **Modul [[craft/si-inuk\|SI-INUK]]** | Direktori mitra terverifikasi (LKS, TKSK, TAGANA, PSM, Karang Taruna) serta gerbang *login* mandiri bagi pengurus lembaga untuk memperbarui profil kelembagaan, masa berlaku tanda daftar, dan laporan layanan tanpa harus datang fisik ke Labuan Bajo. |
+| **Pegawai & Pimpinan Internal** | **Modul [[craft/team-hub-rilis-final\|Team-Hub]]** | Pintu masuk terproteksi (*Staff Login*) di sudut navigasi portal untuk pembagian tugas lintas bidang, penjadwalan rapat, pencatatan notulensi, serta pengunduhan rekap riwayat kinerja harian. |
+
+---
+
 ### Peta Jalan Implementasi Bertahap
 
 * **Fase 1 — Pematangan Modul Mandiri *(Saat Ini)*:** Menyelesaikan pengisian data lintas bidang pada **PIN DINSOSP3A**, menjaga keberlanjutan pemutakhiran data **SI-INUK**, dan membiasakan ritme kerja tim melalui **Team-Hub**.
