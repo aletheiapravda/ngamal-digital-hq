@@ -1,5 +1,5 @@
 ---
-title: "PIN DINSOSP3A (Progres 50%): Integrasi Program Kegiatan & Deploy Pratinjau Cloudflare"
+title: "PIN DINSOSP3A (Progres 50%): Kerangka Aplikasi Siap & Agenda Pengisian Data Lintas Bidang"
 date: 2026-12-02
 tags:
   - budding
@@ -9,31 +9,28 @@ tags:
   - manggarai-barat
 ---
 
-> **Status Proyek:** 🌿 *Budding* (Progres 50% — Tahap Integrasi Data & Pratinjau Sosialisasi Internal)  
+> **Status Proyek:** 🌿 *Budding* (Progres 50% — Kerangka Sistem Terpasang & Pratinjau Sosialisasi Internal)  
+> **Akses Pratinjau Live (Cloudflare Pages):** [pin-dinsosp3a.pages.dev](https://pin-dinsosp3a.pages.dev/)  
 > **Catatan Awal Perancangan:** [[craft/pin-dinsosp3a|PIN DINSOSP3A: Peta Informasi Publik & Pemetaan Spasial 12 Kecamatan Manggarai Barat]]  
 > **Cetak Biru Jangka Panjang:** [[future-blueprint/blueprint-pin-dinsosp3a|Future Blueprint: Peta Jalan Pengembangan PIN DINSOSP3A]]
 
-Setelah merampungkan kerangka pemetaan spasial 12 kecamatan di Kabupaten Manggarai Barat dan struktur basis data di **Supabase**, pengembangan **PIN DINSOSP3A** memasuki tonggak penting di angka **50% kesiapan**.
-
-Fokus utama hari ini berpusat pada dua langkah strategis: **mengintegrasikan data program kegiatan dinas ke dalam sistem** dan **menayangkan versi pratinjau melalui Cloudflare** agar segera dapat dilihat dan diuji bersama di lingkungan internal dinas.
+Setelah merampungkan struktur pemetaan spasial 12 kecamatan di Kabupaten Manggarai Barat dan konektivitas basis data **Supabase**, pengembangan **PIN DINSOSP3A** memasuki tonggak **50% kesiapan** dan resmi ditayangkan dalam versi pratinjau publik melalui **[pin-dinsosp3a.pages.dev](https://pin-dinsosp3a.pages.dev/)**.
 
 ---
 
-### Apa yang Dikerjakan pada Tahap 50% Ini?
+### Kondisi Sistem Saat Ini (50%)
 
-#### 1. Integrasi Program Kegiatan ke dalam Sistem
-* **Penyelarasan Data Kegiatan 2 Tahun Terakhir:** Mulai memasukkan dan memetakan rekaman program kegiatan **DINSOSP3A Kabupaten Manggarai Barat**—mencakup persebaran aktivitas per kecamatan/desa, mitra pelaksana, data Lembaga Kesejahteraan Sosial (LKS), serta riwayat penyaluran bantuan dan pendampingan.
-* **Kesiapan Alur Input Berkelanjutan:** Memastikan struktur tabel dan formulir admin siap menampung pembaruan data kegiatan dari masing-masing bidang agar peta informasi publik terus bertumbuh seiring berjalannya program.
-
-#### 2. Proses *Deploy* Pratinjau ke Cloudflare
-* **Membuka Akses Tautan Langsung:** Meski keseluruhan fitur dan kelengkapan data baru mencapai **50%**, sistem sengaja di-*deploy* lebih awal ke **Cloudflare** agar bentuk visual, peta interaktif, dan alur kerjanya dapat langsung diakses melalui peramban oleh pemangku kepentingan di kantor.
-* **Tujuan Sosialisasi Internal:** Tautan *deploy* ini menjadi bahan peragaan langsung di hadapan **Pimpinan dan sesama pegawai DINSOSP3A**—bukan untuk menunggu sistem sempurna terlebih dahulu, melainkan agar seluruh rekan kerja dapat melihat gambaran nyatanya dan turut berkolaborasi melengkapi data program kegiatan dari setiap bidang ke depannya.
+#### 1. Kerangka Aplikasi Sudah Terbangun & Live di Cloudflare
+* **Infrastruktur & Antarmuka Siap Pakai:** Seluruh kerangka utama aplikasi—mulai dari peta interaktif batas desa/kecamatan Kabupaten Manggarai Barat, filter wilayah, dasbor statistik, hingga halaman administrasi yang terhubung ke **Supabase**—telah terpasang dan dapat diakses langsung melalui peramban.
+* **Data Masing-Masing Bidang Belum Terisi:** Meskipun kerangka sistemnya sudah siap digunakan, **data aktual dari masing-masing bidang di lingkungan DINSOSP3A saat ini belum terisi**. Versi *deploy* ini sengaja ditayangkan terlebih dahulu agar **Pimpinan dan sesama pegawai DINSOSP3A** dapat melihat bentuk nyata serta alur kerja sistem secara langsung dalam sesi sosialisasi internal.
 
 ---
 
-### Langkah Selanjutnya Menuju 100%
-* Menghimpun umpan balik dari pimpinan dan rekan pegawai setelah sesi sosialisasi internal.
-* Melengkapi sisa data kegiatan lintas bidang serta menyempurnakan tampilan filter publik sebelum peluncuran terbuka bagi masyarakat Kabupaten Manggarai Barat.
+### Tugas & Fokus ke Depan (Menuju 100%)
+Setelah sesi sosialisasi bersama Pimpinan dan rekan pegawai, agenda utama berikutnya adalah **pengisian dan pemutakhiran data secara menyeluruh** agar peta informasi publik benar-benar mencerminkan kinerja dinas di lapangan:
+
+* **Inventarisasi & Unggah Data Lintas Bidang:** Memastikan seluruh data **program kerja, kegiatan lapangan, mitra pelaksana (seperti LKS dan unsur PSKS), penyaluran bantuan sosial, kegiatan pendampingan, serta layanan kesejahteraan sosial lainnya** dari setiap bidang diunggah ke dalam sistem **PIN DINSOSP3A**.
+* **Validasi Spasial & Publikasi Terbuka:** Memverifikasi ketepatan titik lokasi desa/kecamatan pada setiap kegiatan yang masuk sebelum dibuka secara luas sebagai sarana keterbukaan informasi publik bagi masyarakat Kabupaten Manggarai Barat.
 
 ---
 
