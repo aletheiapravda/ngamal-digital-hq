@@ -37,4 +37,4 @@ Fokus utama hari ini berpusat pada dua langkah strategis: **mengintegrasikan dat
 
 ---
 
-Kembali ke [[craft/index|Project Showcase (Craft)]] atau telusuri [[future-blueprint/blueprint-pin-dinsosp3a|Future Blueprint PIN DINSOSP3A]].
+Kembali ke [[craft/index|Project Showcase]] atau telusuri [[future-blueprint/blueprint-pin-dinsosp3a|Future Blueprint PIN DINSOSP3A]].

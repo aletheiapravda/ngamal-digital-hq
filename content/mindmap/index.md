@@ -1,5 +1,5 @@
 ---
-title: MindMap
+title: Knowledge Graph
 ---
 
 Jaringan catatan belajar, model mental, dan fragmen ide yang saling terhubung.

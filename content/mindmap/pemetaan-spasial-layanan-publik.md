@@ -17,4 +17,4 @@ Laporan kegiatan dalam bentuk tabel angka sering kali sulit dibaca oleh masyarak
 
 ---
 
-Kembali ke [[mindmap/index|MindMap]] atau baca cetak biru lengkapnya di [[future-blueprint/blueprint-pin-dinsosp3a|Future Blueprint PIN DINSOSP3A]].
+Kembali ke [[mindmap/index|Knowledge Graph]] atau baca cetak biru lengkapnya di [[future-blueprint/blueprint-pin-dinsosp3a|Future Blueprint PIN DINSOSP3A]].

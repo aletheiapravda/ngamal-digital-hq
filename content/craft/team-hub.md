@@ -63,4 +63,4 @@ Menyelesaikan 10% tahap pemolesan akhir berdasarkan umpan balik penggunaan nyata
 
 ---
 
-Kembali ke [[craft/index|Craft]] atau jelajahi catatan terkait di [[mindmap/arsitektur-pwa-kolaborasi|Arsitektur PWA untuk Kolaborasi Tim]].
+Kembali ke [[craft/index|Project Showcase]] atau jelajahi catatan terkait di [[mindmap/arsitektur-pwa-kolaborasi|Arsitektur PWA untuk Kolaborasi Tim]].

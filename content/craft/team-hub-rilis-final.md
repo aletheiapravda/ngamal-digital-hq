@@ -41,4 +41,4 @@ Bagi Anda yang ingin melihat bagaimana sistem ini dirakit baris demi baris dari 
 
 ---
 
-Kembali ke [[craft/index|Project Showcase (Craft)]] atau jelajahi catatan teknis terkait di [[mindmap/arsitektur-pwa-kolaborasi|Arsitektur PWA untuk Kolaborasi Tim]].
+Kembali ke [[craft/index|Project Showcase]] atau jelajahi catatan teknis terkait di [[mindmap/arsitektur-pwa-kolaborasi|Arsitektur PWA untuk Kolaborasi Tim]].

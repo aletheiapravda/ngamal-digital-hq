@@ -18,4 +18,4 @@ Membangun aplikasi kerja tim tidak cukup hanya tampil bagus di layar komputer. D
 
 ---
 
-Kembali ke [[mindmap/index|MindMap]] atau lihat penerapannya pada [[craft/team-hub|Team-Hub]].
+Kembali ke [[mindmap/index|Knowledge Graph]] atau lihat penerapannya pada [[craft/team-hub|Team-Hub]].

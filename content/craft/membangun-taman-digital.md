@@ -23,7 +23,7 @@ Sebelum menyentuh satu baris kode pun, langkah pertama adalah menetapkan arah es
 
 Saya merancang struktur navigasi _sidebar_ kiri permanen layaknya ruang kerja arsitektural agar pengunjung dapat langsung menjelajahi empat pilar utama:
 
-- **About / Me:** Pintu perkenalan mengenai siapa saya, nilai yang dipegang, dan kanal untuk terhubung.
+- **About:** Pintu perkenalan mengenai siapa saya, nilai yang dipegang, dan kanal untuk terhubung.
 - **Craft:** Galeri karya nyata dan catatan rekayasa di balik proyek-proyek digital yang saya bangun (seperti [[craft/team-hub|Team-Hub]] dan [[craft/pin-dinsosp3a|PIN DINSOSP3A]]).
 - **Future Blueprint:** Peta jalan visi jangka panjang dan arah pengembangan ke depan.
 - **MindMap:** Jaringan catatan belajar dan konsep yang saling bertautan.
@@ -61,4 +61,4 @@ Dengan seluruh struktur halaman, tautan internal, dan dokumentasi proyek yang te
 
 Selamat datang di **Ngamal's Digital Garden**—sebuah ruang yang akan terus bertumbuh seiring perjalanan belajar dan berkarya.
 
-Kembali ke [[craft/index|Craft]] atau mulai jelajahi [[index|Halaman Utama]].
+Kembali ke [[craft/index|Project Showcase]] atau mulai jelajahi [[index|Halaman Utama]].

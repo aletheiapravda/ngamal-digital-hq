@@ -1,5 +1,5 @@
 ---
-title: Craft
+title: Project Showcase
 ---
 
 Daftar karya, aplikasi yang sedang dibangun, serta dokumentasi rekayasa di balik layar.

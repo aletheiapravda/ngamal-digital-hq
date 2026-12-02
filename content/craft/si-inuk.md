@@ -58,4 +58,4 @@ Kini, **SI-INUK** telah melewati masa tugas Latsar dan berdiri sebagai sistem ya
 
 ---
 
-Kembali ke [[craft/index|Craft]] atau jelajahi karya lainnya di [[index|Ngamal's Digital Garden]].
+Kembali ke [[craft/index|Project Showcase]] atau jelajahi karya lainnya di [[index|Ngamal's Digital Garden]].

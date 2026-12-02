@@ -68,4 +68,4 @@ Sebelum resmi di-_deploy_ ke internet, fokus berikutnya adalah mengoptimalkan pe
 
 ---
 
-Kembali ke [[craft/index|Craft]] atau jelajahi catatan lainnya di [[mindmap/index|MindMap]].
+Kembali ke [[craft/index|Project Showcase]] atau jelajahi catatan lainnya di [[mindmap/index|Knowledge Graph]].

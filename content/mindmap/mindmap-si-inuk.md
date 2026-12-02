@@ -55,4 +55,4 @@ Peta pikiran (*MindMap*) ini merangkum struktur sistem, alur kerja pengguna, dan
 
 ---
 
-Kembali ke [[mindmap/index|MindMap]] atau baca rencana jangka panjangnya di [[future-blueprint/blueprint-si-inuk|Future Blueprint SI-INUK]].
+Kembali ke [[mindmap/index|Knowledge Graph]] atau baca rencana jangka panjangnya di [[future-blueprint/blueprint-si-inuk|Future Blueprint SI-INUK]].
