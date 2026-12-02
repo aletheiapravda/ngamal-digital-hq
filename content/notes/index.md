@@ -1,0 +1,12 @@
+---
+title: Digital Notes
+tags:
+  - digital-notes
+---
+
+Dokumentasi perjalanan belajar, catatan reflektif tugas pelayanan publik, serta kisah di balik layar pengembangan sistem digital.
+
+### Daftar Catatan & Refleksi
+
+- [[notes/refleksi-perjalanan-aktualisasi-si-inuk|Catatan Reflektif Perjalanan Aktualisasi: Dari Penugasan Hingga Terwujudnya SI-INUK]] *(🌳 Evergreen)*
+- [[notes/catatan-reflektif-proses-digital-garden|Dari Pemula ke Full-Stack: Catatan Reflektif Merakit Taman Digital & PIN DINSOSP3A]] *(🌳 Evergreen)*

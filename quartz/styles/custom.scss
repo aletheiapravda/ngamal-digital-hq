@@ -432,3 +432,18 @@ body[data-slug="future-blueprint/index"] .page-listing > p {
   background-color: rgba(128, 128, 128, 0.24) !important;
   transform: translateY(-1px);
 }
+
+/* NGAMAL_RIGHT_SIDEBAR_FIX */
+body[data-slug="notes/index"] .center ul.section-ul,
+body[data-slug="notes/index"] .page-listing > p {
+  display: none !important;
+}
+
+@media all and (min-width: 801px) {
+  .sidebar.right {
+    max-height: calc(100vh - 2rem) !important;
+    overflow-y: auto !important;
+    padding-bottom: 2.5rem !important;
+    scrollbar-width: thin;
+  }
+}
