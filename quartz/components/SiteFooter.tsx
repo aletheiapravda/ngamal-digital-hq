@@ -5,7 +5,18 @@ const SiteFooter = ({ displayClass }: QuartzComponentProps) => (
     <p>© 2026 Derry Ngamal_DG</p>
     <ul>
       <li>
-        <a href="https://instagram.com">Instagram</a>
+        <a
+          href="https://www.facebook.com/derryngamal.kulas"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Facebook
+        </a>
+      </li>
+      <li>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+          Instagram
+        </a>
       </li>
       <li>
         <a href="mailto:derryngamal@gmail.com">Email</a>
