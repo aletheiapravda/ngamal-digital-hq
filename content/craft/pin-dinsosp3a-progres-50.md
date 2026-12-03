@@ -34,4 +34,25 @@ Setelah sesi sosialisasi bersama Pimpinan dan rekan pegawai, agenda utama beriku
 
 ---
 
+### Perkembangan Terkini: Integrasi Data Lapangan KoboToolbox & Pemutakhiran Lintas Bidang *(🌿 Budding — Sedang Berjalan)*
+
+> **Status Saat Ini:** Proses integrasi dan pengunggahan data masih aktif berjalan secara bertahap seiring masuknya rekap pendataan dari masing-masing bidang.
+
+Setelah kerangka aplikasi **PIN DINSOSP3A** resmi mengudara dan pintu administrasi terhubung penuh dengan basis data **Supabase**, pengembangan memasuki fase paling krusial: **menghidupkan peta informasi publik dengan data nyata hasil kerja lapangan**.
+
+#### 1. Jembatan Integrasi dari Pendataan Lapangan (`KoboToolbox`)
+Selama ini, hasil pemantauan lapangan—seperti laporan kunjungan rumah (*home visit*) oleh para **Pendamping ODGJ**—dikumpulkan menggunakan platform **KoboToolbox**. Agar data mentah tersebut siap ditayangkan di peta publik tanpa mengorbankan keamanan informasi, dibangun alur pengolahan data sebelum diunggah:
+* **Penyaringan Data Pribadi (*Data Sanitization*):** Menghapus kolom sensitif seperti NIK, Nomor KK, tanggal lahir lengkap, serta tautan foto mentah KoboToolbox agar keterbukaan informasi tetap mematuhi perlindungan data pribadi penerima manfaat.
+* **Validasi & Koreksi Koordinat Spasial:** Memisahkan titik koordinat GPS lapangan ke dalam format standar (`latitude` dan `longitude`) serta melengkapi titik lokasi yang belum memiliki koordinat presisi menggunakan titik pusat desa/kecamatan di Kabupaten Manggarai Barat.
+
+#### 2. Ekspansi Kategori & Pengunggahan Data Bidang Rehsos dan Dayasos
+Untuk mengakomodasi keragaman layanan di lingkungan **DINSOSP3A Kabupaten Manggarai Barat**, struktur unggahan dan filter peta diperluas agar setiap subkategori kegiatan tersimpan secara terpisah tanpa saling menimpa:
+* **Bidang Pemberdayaan Sosial (Dayasos):** Telah mulai diisi dengan data kelembagaan **Lembaga Kesejahteraan Sosial (LKS)** dan **Komunitas Adat Terpencil (KAT)**, serta disiapkan untuk unsur **TKSK**, **LK3**, dan **TMP**.
+* **Bidang Rehabilitasi Sosial (Rehsos):** Dilengkapi dengan 9 kategori layanan spesifik (*Pendamping ODGJ, Penyediaan Permakanan, Alat Bantu, Bimsos, BFMST, Rujukan, LUT, AT,* dan *PDT*), diawali dengan integrasi **105 data kunjungan pendampingan ODGJ** lintas kecamatan.
+
+#### 3. Fokus Proses yang Sedang Berjalan
+Saat ini, proses **pembersihan berkas, verifikasi koordinat, dan pengunggahan data kegiatan 2 tahun terakhir dari tiap bidang masih terus berlangsung**. Setiap berkas yang selesai divalidasi langsung diunggah melalui Dashboard Admin sehingga sebaran layanan sosial di 12 kecamatan Kabupaten Manggarai Barat semakin lengkap dan akurat dari hari ke hari.
+
+---
+
 Kembali ke [[craft/index|Project Showcase]] atau telusuri [[future-blueprint/blueprint-pin-dinsosp3a|Future Blueprint PIN DINSOSP3A]].
