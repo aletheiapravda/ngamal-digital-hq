@@ -5,10 +5,12 @@ tags:
 ---
 
 ### Terhubung dengan Saya
-Saya selalu terbuka terhadap diskusi, gagasan baru, maupun peluang kolaborasi. Anda dapat menyapa atau menghubungi saya melalui:
 
-- **Instagram:** [@komodopackagetour](https://instagram.com)
-- **Email:** [derryngamal@gmail.com](mailto:derryngamal@gmail.com)
+Saya selalu terbuka terhadap diskusi seputar inovasi pelayanan publik, pengelolaan data spasial, gagasan baru, maupun peluang kolaborasi. Anda dapat menyapa atau menghubungi saya melalui:
+
+* **Email:** [derryngamal@gmail.com](mailto:derryngamal@gmail.com)
+* **Facebook:** [Derry Ngamal Kulas](https://facebook.com)
+* **Instagram:** [@komodopackagetour](https://instagram.com)
 
 ---
 
