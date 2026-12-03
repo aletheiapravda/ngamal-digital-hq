@@ -23,3 +23,21 @@ Saya selalu terbuka terhadap diskusi, gagasan baru, maupun peluang kolaborasi. A
 
 - **Instagram:** [@komodopackagetour](https://instagram.com)
 - **Email:** [derryngamal@gmail.com](mailto:derryngamal@gmail.com)
+
+---
+
+### Perjalanan Karier & Pengabdian
+
+Perjalanan profesional saya bertumpu pada satu benang merah: **mendengar persoalan langsung dari akar rumput, mengolahnya berbasis data, dan merancang solusi yang berdampak bagi masyarakat**. Pengalaman lintas sektor selama lebih dari satu dekade inilah yang menjadi fondasi dalam membangun berbagai inisiatif digital pelayanan publik hari ini.
+
+* **2025 – Sekarang | Penyuluh Sosial Ahli Pertama (ASN) — Dinas Sosial, Pemberdayaan Perempuan dan Perlindungan Anak (DinsosP3A) Kab. Manggarai Barat**  
+  Mengemban tugas penyuluhan, edukasi, dan pendampingan sosial bagi masyarakat serta unsur Potensi dan Sumber Kesejahteraan Sosial (PSKS). Memadukan pendekatan lapangan dengan rekayasa teknologi informasi melalui pengembangan ekosistem aplikasi pelayanan publik (**SI-INUK**, **PIN DINSOSP3A**, dan **Team-Hub**) untuk memperkuat tata kelola data dan transparansi layanan sosial di 12 kecamatan Kabupaten Manggarai Barat.
+
+* **2021 – 2024 | *Team Lead*, Peneliti Lapangan & *Freelance Tour Guide***  
+  Memimpin tim (*team lead*), mengelola data, dan mengeksekusi riset lapangan pada berbagai proyek strategis bersama lembaga nasional dan institusi riset—di antaranya **Bank Indonesia (BI)**, **Kementerian ATR/BPN**, **Kemenparekraf**, **Universitas Gadjah Mada (UGM)**, **Surveyor Indonesia**, **BISAID** *(riset & consulting)*, serta **Survei Status Gizi Indonesia (SSGI)**. Di sela kegiatan riset, turut mendampingi wisatawan sebagai pemandu wisata lepas (*freelance tour guide*) di kawasan Labuan Bajo dan sekitarnya.
+
+* **November 2018 – Oktober 2021 | Pendamping Lokal Desa (PLD) Kec. Boleng — Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi**  
+  Mendampingi langsung perencanaan, pelaksanaan, pengawasan, dan evaluasi pengelolaan Dana Desa di wilayah Kecamatan Boleng. Memfasilitasi masyarakat dalam pemetaan potensi dan persoalan desa, pembentukan serta pengembangan Badan Usaha Milik Desa (**BUMDes**), pelaporan keuangan desa berbasis aplikasi **SISKEUDes**, hingga pendataan **SDGs Desa**.
+
+* **2015 – 2018 | Staf Lapangan DPR-RI**  
+  Mengawali kiprah pelayanan publik dengan menyerap aspirasi masyarakat, menjembatani komunikasi konstituen di lapangan, serta mengawal berbagai program pemberdayaan masyarakat di daerah pemilihan.
