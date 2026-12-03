@@ -10,7 +10,7 @@ tags:
 ---
 
 > **Status Proyek:** 🌿 *Budding* (Tahap Integrasi Data Lapangan & Pemutakhiran Lintas Bidang — Sedang Berjalan)  
-> **Akses Aplikasi Live:** [pin-dinsosp3a.pages.dev](https://pages.dev)  
+> **Akses Aplikasi Live:** [pin-dinsosp3a.pages.dev](https://pin-dinsosp3a.pages.dev/)  
 > **Tahap Sebelumnya:** [[craft/pin-dinsosp3a-progres-50|PIN DINSOSP3A (Progres 50%): Kerangka Aplikasi Siap & Agenda Pengisian Data Lintas Bidang]]  
 > **Catatan Awal Perancangan:** [[craft/pin-dinsosp3a|PIN DINSOSP3A: Peta Informasi Publik & Pemetaan Spasial 12 Kecamatan Manggarai Barat]]
 
