@@ -2,7 +2,7 @@ import { QuartzComponentConstructor, QuartzComponentProps } from "./types"
 
 const SiteFooter = ({ displayClass }: QuartzComponentProps) => (
   <footer class={displayClass ?? ""}>
-    <p>© 2026 Derry Ngamal · Ngamal's Digital Garden</p>
+    <p>© 2026 Derry Ngamal_DG</p>
     <ul>
       <li>
         <a href="https://instagram.com">Instagram</a>
