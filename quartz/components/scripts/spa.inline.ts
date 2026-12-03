@@ -403,7 +403,7 @@ if (!customElements.get("route-announcer")) {
         <a href="/notes/" class="ngamal-sb-link"><span class="ngamal-sb-title">Digital Notes</span><span class="ngamal-sb-sub">Catatan dan dokumentasi</span></a>
       </div>
       <div class="ngamal-sb-divider"></div>
-      <a href="/about#terhubung-dengan-saya" class="ngamal-sb-link"><span class="ngamal-sb-title">Contact</span><span class="ngamal-sb-sub">Hubungi saya</span></a>
+      <a href="/contact" class="ngamal-sb-link"><span class="ngamal-sb-title">Contact</span><span class="ngamal-sb-sub">Hubungi saya</span></a>
     </div>`
 
     document.querySelectorAll(".explorer-content").forEach((el) => {

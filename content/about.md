@@ -18,12 +18,6 @@ Di taman digital ini, Anda dapat menelusuri proses di balik pengembangan proyek 
 - **[[craft/pin-dinsosp3a|PIN DINSOSP3A]]:** Platform pemetaan spasial dan transparansi informasi layanan publik 12 kecamatan di Kabupaten Manggarai Barat (lihat juga rancangan jangka panjangnya di **[[future-blueprint/blueprint-pin-dinsosp3a|Future Blueprint]]**).
 - **[[craft/team-hub|Team-Hub]]:** *Workspace* kolaborasi tim lintas peran (*Leader* & *Member*) berbasis *Progressive Web App* (PWA).
 
-### Terhubung dengan Saya
-Saya selalu terbuka terhadap diskusi, gagasan baru, maupun peluang kolaborasi. Anda dapat menyapa atau menghubungi saya melalui:
-
-- **Instagram:** [@komodopackagetour](https://instagram.com)
-- **Email:** [derryngamal@gmail.com](mailto:derryngamal@gmail.com)
-
 ---
 
 ### Perjalanan Karier & Pengabdian
