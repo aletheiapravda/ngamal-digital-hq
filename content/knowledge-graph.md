@@ -19,6 +19,7 @@ tags:
 
 #### 2. Eksekusi & Produk Digital (*Project Showcase*)
 * [[craft/si-inuk|SI-INUK]] — *Fondasi integrasi data kelembagaan PSKS dan Lembaga Kesejahteraan Sosial (LKS).*
+* [[craft/pin-dinsosp3a-integrasi-kobotoolbox|PIN DINSOSP3A (Tahap Integrasi Data): KoboToolbox & Pemutakhiran Lintas Bidang]] — *Integrasi data lapangan KoboToolbox serta pengunggahan data Rehsos dan Dayasos.*
 * [[craft/pin-dinsosp3a-progres-50|PIN DINSOSP3A (Progres 50%)]] — *Peta informasi spasial 12 kecamatan Kabupaten Manggarai Barat.*
 * [[craft/team-hub-rilis-final|Team-Hub v1.0]] — *Ruang kerja koordinasi tim, rapat, dan notulensi internal.*
 * [[craft/membangun-taman-digital|Membangun Ngamal's Digital Garden]] — *Arsitektur rumah digital berbasis Quartz v5 & Cloudflare.*
