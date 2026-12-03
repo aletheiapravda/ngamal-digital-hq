@@ -56,9 +56,17 @@ Keberhasilan SI-INUK tidak berhenti pada layar kode, melainkan telah melewati ra
 
 1. **Seminar Laporan Aktualisasi Latsar CPNS:** Rancangan dan hasil implementasi SI-INUK berhasil dipertanggungjawabkan dan diseminarkan di hadapan Coach, Mentor, dan Penguji dari BPSDMD Provinsi Nusa Tenggara Timur.
 2. **Sosialisasi Internal di DINSOSP3A Manggarai Barat (23 September 2026):** Dipresentasikan langsung di hadapan pimpinan dan seluruh staf DINSOSP3A untuk menghimpun masukan teknis dan menyelaraskan alur kerja dinas. Evaluasi internal menunjukkan mayoritas peserta memahami cara kerja sistem dan mendukung penuh penerapannya di lingkungan dinas.
+
+   ![Sosialisasi Internal SI-INUK di DINSOSP3A Manggarai Barat](/assets/sosialisasi-internal-dinsosp3a.jpg)
+   *Dokumentasi Sosialisasi Internal SI-INUK di hadapan pimpinan dan staf DINSOSP3A Kabupaten Manggarai Barat (23 September 2026).*
+
 3. **Sosialisasi Eksternal bagi Para PSKS Kabupaten Manggarai Barat (10 Oktober 2026):** Diperkenalkan dan didemonstrasikan langsung di Aula Nakertrans Kabupaten Manggarai Barat kepada perwakilan **LKS, TKSK, LK3, dan unsur PSKS lainnya**. Survei umpan balik menunjukkan **81,8% responden menilai SI-INUK sangat relevan** dengan kebutuhan pemutakhiran data PSKS dan mudah digunakan.
 
 ---
+
+
+   ![Sosialisasi Eksternal SI-INUK bagi Para PSKS Kabupaten Manggarai Barat](/assets/sosialisasi-eksternal-psks.jpg)
+   *Dokumentasi Sosialisasi Eksternal dan demonstrasi aplikasi SI-INUK bersama para unsur PSKS Kabupaten Manggarai Barat (10 Oktober 2026).*
 
 ### Status Saat Ini (*Evergreen*)
 Kini, **SI-INUK** telah melewati masa tugas Latsar dan berdiri sebagai sistem yang matang (**🌳 Evergreen**)—menjadi fondasi digitalisasi layanan kesejahteraan sosial di Kabupaten Manggarai Barat yang siap dikembangkan lebih luas ke seluruh modul PSKS di masa mendatang.
