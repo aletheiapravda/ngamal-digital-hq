@@ -466,3 +466,17 @@ body[data-slug="notes/index"] .page-listing > p {
     scrollbar-width: thin;
   }
 }
+
+
+/* NGAMAL_PORTRAIT_IMG_SIZE */
+article img[src*="sosialisasi-internal-dinsosp3a"],
+article img[src*="sosialisasi-eksternal-psks"] {
+  max-width: 360px !important;
+  width: 100% !important;
+  height: auto !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12) !important;
+  display: block !important;
+  margin-top: 0.75rem !important;
+  margin-bottom: 0.4rem !important;
+}
