@@ -13,4 +13,3 @@ Daftar karya, aplikasi yang sedang dibangun, serta dokumentasi rekayasa di balik
 - [[craft/team-hub-01-overview|Project Overview Team-Hub: Menyatukan Kolaborasi dalam Satu Ruang Kerja Digital]] *(🌳 Evergreen)* — [Live Demo](https://team-hub-1pi.pages.dev/)
 - [[craft/team-hub-02-system-architecture|System Architecture: Bagaimana Komponen Team-Hub Saling Terhubung]] *(🌳 Evergreen)*
 - [[craft/team-hub-rilis-final|Team-Hub v1.0: Resmi Rilis 100% Siap Pakai untuk Kolaborasi Tim]] *(🌳 Evergreen)* — [Live Demo](https://team-hub-1pi.pages.dev/)
-- [[craft/team-hub|Team-Hub: Workspace Kolaborasi Tim dari Nol hingga Siap Produksi]] *(🌿 Budding)* — [Live Demo](https://team-hub-1pi.pages.dev/)
