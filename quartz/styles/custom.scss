@@ -480,3 +480,140 @@ article img[src*="sosialisasi-eksternal-psks"] {
   margin-top: 0.75rem !important;
   margin-bottom: 0.4rem !important;
 }
+
+
+/* NGAMAL_HOME_SHOWCASE_CARDS */
+.ngamal-hero {
+  margin: 0.5rem 0 1.25rem 0;
+}
+
+.ngamal-hero-tagline {
+  font-size: 1.15rem;
+  color: var(--secondary);
+  margin-bottom: 0.35rem !important;
+}
+
+.ngamal-hero-desc {
+  color: var(--darkgray);
+  margin-top: 0 !important;
+}
+
+.ngamal-project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  margin: 1rem 0 1.5rem 0;
+}
+
+.ngamal-project-card {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding: 1.15rem;
+  border-radius: 14px;
+  background: rgba(128, 128, 128, 0.05);
+  border: 1px solid rgba(128, 128, 128, 0.22);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.ngamal-project-media {
+  flex: 0 0 250px;
+  max-width: 250px;
+}
+
+.ngamal-project-media img {
+  width: 100% !important;
+  height: 165px !important;
+  object-fit: cover !important;
+  border-radius: 10px !important;
+  border: 1px solid rgba(128, 128, 128, 0.2);
+  margin: 0 !important;
+  display: block;
+}
+
+.ngamal-project-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.ngamal-project-header h3 {
+  margin: 0 0 0.45rem 0 !important;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.ngamal-status-badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.6rem;
+}
+
+.status-evergreen {
+  background: rgba(34, 139, 34, 0.12);
+  color: #1e6b2b;
+  border: 1px solid rgba(34, 139, 34, 0.28);
+}
+
+.status-budding {
+  background: rgba(180, 120, 20, 0.12);
+  color: #8a5600;
+  border: 1px solid rgba(180, 120, 20, 0.28);
+}
+
+.ngamal-project-body p {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  margin: 0 0 0.85rem 0 !important;
+  color: var(--darkgray);
+}
+
+.ngamal-project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.ngamal-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.9rem;
+  border-radius: 8px;
+  background: var(--secondary);
+  color: var(--light) !important;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.ngamal-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.85rem;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--secondary) !important;
+  border: 1px solid rgba(128, 128, 128, 0.35);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+@media (max-width: 720px) {
+  .ngamal-project-card {
+    flex-direction: column;
+  }
+  .ngamal-project-media {
+    flex: none;
+    max-width: 100%;
+    width: 100%;
+  }
+  .ngamal-project-media img {
+    height: auto !important;
+    max-height: 220px !important;
+  }
+}
