@@ -7,7 +7,7 @@ tags:
   - engineering
 ---
 
-> **Status Catatan:** 🌿 *Budding* — Catatan pembelajaran teknis dari pengembangan [[craft/team-hub|Team-Hub]].
+> **Status Catatan:** 🌿 *Budding* — Catatan pembelajaran teknis dari pengembangan [[craft/team-hub-01-overview|Team-Hub]].
 
 Membangun aplikasi kerja tim tidak cukup hanya tampil bagus di layar komputer. Di lapangan, anggota tim sering mengakses sistem melalui ponsel dengan kondisi jaringan yang berubah-ubah.
 
@@ -18,4 +18,4 @@ Membangun aplikasi kerja tim tidak cukup hanya tampil bagus di layar komputer. D
 
 ---
 
-Kembali ke [[mindmap/index|Knowledge Graph]] atau lihat penerapannya pada [[craft/team-hub|Team-Hub]].
+Kembali ke [[mindmap/index|Knowledge Graph]] atau lihat penerapannya pada [[craft/team-hub-01-overview|Team-Hub]].

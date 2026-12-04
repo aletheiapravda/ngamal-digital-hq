@@ -9,7 +9,7 @@ Berbeda dari blog konvensional yang tersusun berdasarkan urutan tanggal terbit, 
 
 ### Sorotan Karya & Catatan Utama
 - **[[craft/si-inuk|SI-INUK: Sistem Integrasi Navigasi Unit Kesejahteraan Sosial]]** *(🌳 Evergreen)* — Digitalisasi data PSKS pada DINSOSP3A Kabupaten Manggarai Barat.
-- **[[craft/team-hub|Team-Hub: Workspace Kolaborasi Tim]]** *(🌿 Budding)* — Ruang kerja kolaborasi lintas peran (*Leader* & *Member*) berbasis PWA.
+- **[[craft/team-hub-01-overview|Team-Hub: Workspace Kolaborasi Tim]]** *(🌿 Budding)* — Ruang kerja kolaborasi lintas peran (*Leader* & *Member*) berbasis PWA.
 - **[[craft/pin-dinsosp3a|PIN DINSOSP3A: Pemetaan Spasial 12 Kecamatan]]** *(🌱 Seedling)* — Peta informasi publik layanan sosial Kabupaten Manggarai Barat.
 - **[[craft/membangun-taman-digital|Membangun Ngamal's Digital Garden dari Nol]]** *(🌳 Evergreen)* — Catatan teknis di balik layar perancangan situs ini.
 

@@ -16,7 +16,7 @@ Saya berfokus merancang dan membangun sistem digital yang praktis, ringan, serta
 Di taman digital ini, Anda dapat menelusuri proses di balik pengembangan proyek yang sedang dan telah saya bangun:
 - **[[craft/si-inuk|SI-INUK]]:** Sistem Integrasi Navigasi Unit Kesejahteraan Sosial (PSKS) pada DINSOSP3A Kabupaten Manggarai Barat.
 - **[[craft/pin-dinsosp3a|PIN DINSOSP3A]]:** Platform pemetaan spasial dan transparansi informasi layanan publik 12 kecamatan di Kabupaten Manggarai Barat (lihat juga rancangan jangka panjangnya di **[[future-blueprint/blueprint-pin-dinsosp3a|Future Blueprint]]**).
-- **[[craft/team-hub|Team-Hub]]:** *Workspace* kolaborasi tim lintas peran (*Leader* & *Member*) berbasis *Progressive Web App* (PWA).
+- **[[craft/team-hub-01-overview|Team-Hub]]:** *Workspace* kolaborasi tim lintas peran (*Leader* & *Member*) berbasis *Progressive Web App* (PWA).
 
 ---
 
