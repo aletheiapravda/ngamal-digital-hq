@@ -4,7 +4,7 @@ title: "Welcome to Ngamal's Digital Garden"
 
 <div class="ngamal-hero">
   <p class="ngamal-hero-tagline"><strong>Think. Build. Connect. Grow.</strong></p>
-  <p class="ngamal-hero-desc"><em>A personal space where ideas evolve into knowledge, experiments turn into digital solutions, and every creation becomes part of a growing journey.</em></p>
+  <p class="ngamal-hero-desc"><em>A personal space to cultivate ideas, document knowledge, explore technology, and transform experiments into meaningful digital solutions.</em></p>
 </div>
 
 ---
