@@ -193,5 +193,5 @@ Perbandingan antariterasi memperlihatkan bahwa dokumentasi proyek berkembang dar
 
 ---
 
-**Navigasi Seri Team-Hub:** [[craft/team-hub-02-system-architecture|← Bagian 2: System Architecture]] · **Bagian 3: Development Journey** *(Saat Ini)* · *(Bagian 4–7 segera menyusul)*  
+**Navigasi Seri Team-Hub:** [[craft/team-hub-02-system-architecture|← Bagian 2: System Architecture]] · **Bagian 3: Development Journey** *(Saat Ini)* · [[craft/team-hub-04-core-features|Bagian 4: Core Features & Implementation →]]  
 Kembali ke [[craft/index|Project Showcase]] atau telusuri keterkaitannya di [[knowledge-graph|Knowledge Graph]].
