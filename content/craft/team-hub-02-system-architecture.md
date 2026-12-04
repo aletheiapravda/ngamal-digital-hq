@@ -186,5 +186,5 @@ Arsitektur Team-Hub menggabungkan antarmuka web modern, layanan *backend* terkel
 
 ---
 
-**Navigasi Seri Team-Hub:** [[craft/team-hub-01-overview|← Bagian 1: Project Overview]] · **Bagian 2: System Architecture** *(Saat Ini)* · *(Bagian 3–7 segera menyusul)*  
+**Navigasi Seri Team-Hub:** [[craft/team-hub-01-overview|← Bagian 1: Project Overview]] · **Bagian 2: System Architecture** *(Saat Ini)* · [[craft/team-hub-03-development-journey|Bagian 3: Development Journey →]]  
 Kembali ke [[craft/index|Project Showcase]] atau telusuri keterkaitannya di [[knowledge-graph|Knowledge Graph]].
