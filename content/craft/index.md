@@ -16,4 +16,4 @@ Daftar karya, aplikasi yang sedang dibangun, serta dokumentasi rekayasa di balik
 - [[craft/team-hub-04-core-features|Core Features & Implementation: Fitur yang Menggerakkan Team-Hub]] *(🌳 Evergreen)*
 - [[craft/team-hub-05-database-backend|Database & Backend Engineering: Fondasi Data di Balik Team-Hub]] *(🌳 Evergreen)*
 - [[craft/team-hub-06-technical-review-blueprint|Para Sahabat: Technical Review & Future Blueprint]] *(🌿 Budding)*
-- [[craft/team-hub-07-uji-coba-dan-sosialisasi|Team-Hub: Dari Masukan Para Sahabat Menuju Uji Coba Penggunaan]] *(🌿 Budding)* — [Live Demo](https://pages.dev)
+- [[craft/team-hub-07-uji-coba-dan-sosialisasi|Team-Hub: Dari Masukan Para Sahabat Menuju Uji Coba Penggunaan]] *(🌿 Budding)* — [Live Demo](https://team-hub-1pi.pages.dev/)
