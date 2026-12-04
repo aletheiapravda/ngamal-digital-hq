@@ -1,18 +1,27 @@
 ---
-title: Selamat Datang di Ngamal's Digital Garden
-comments: false
+title: "Ngamal's Digital Garden"
 ---
 
-Ruang kendali pribadi untuk merangkai pengetahuan, mendokumentasikan proses rekayasa aplikasi, dan merancang peta jalan pengembangan jangka panjang.
-
-Berbeda dari blog konvensional yang tersusun berdasarkan urutan tanggal terbit, taman digital ini adalah **arsip hidup** tempat gagasan mentah (*Seedling*), proyek yang sedang dikalibrasi (*Budding*), hingga karya matang (*Evergreen*) terus dirawat dan dihubungkan.
-
-### Sorotan Karya & Catatan Utama
-- **[[craft/si-inuk|SI-INUK: Sistem Integrasi Navigasi Unit Kesejahteraan Sosial]]** *(🌳 Evergreen)* — Digitalisasi data PSKS pada DINSOSP3A Kabupaten Manggarai Barat.
-- [[craft/team-hub-07-uji-coba-dan-sosialisasi|Team Hub: Ujicoba Penggunaan]] *(🌿 Budding)*
-- **[[craft/pin-dinsosp3a|PIN DINSOSP3A: Pemetaan Spasial 12 Kecamatan]]** *(🌱 Seedling)* — Peta informasi publik layanan sosial Kabupaten Manggarai Barat.
-- **[[craft/membangun-taman-digital|Membangun Ngamal's Digital Garden dari Nol]]** *(🌳 Evergreen)* — Catatan teknis di balik layar perancangan situs ini.
+Selamat datang di **Ngamal's Digital Garden**—ruang kerja digital tempat gagasan pelayanan publik, catatan pembelajaran teknis, dan rekayasa aplikasi bertumbuh secara terbuka dan terdokumentasi.
 
 ---
 
-Gunakan menu navigasi di **sidebar kiri** atau klik ikon **Tampilan Grafik** di sebelah kanan untuk menjelajahi hubungan antar-catatan.
+### Dasbor Ekosistem Aplikasi
+
+Berikut adalah ringkasan status pengembangan dan akses langsung menuju seluruh aplikasi yang sedang saya bangun dan kelola:
+
+| Aplikasi | Fokus & Fungsi Utama | Status Terkini | Dokumentasi & Akses |
+| :--- | :--- | :--- | :--- |
+| **SI-INUK** | Sistem Integrasi Navigasi Unit Kesejahteraan Sosial bagi unsur PSKS dan LKS Kab. Manggarai Barat. | 🌳 *Evergreen* *(Implementasi & Sosialisasi)* | [[craft/si-inuk|Baca Studi Kasus]] · [Buka Aplikasi ↗](https://si-inuk-cpns-skp.pages.dev/) |
+| **PIN DINSOSP3A** | Peta Informasi Publik & pemetaan spasial kegiatan lintas bidang (Rehsos, Dayasos, PSKB) di 12 kecamatan. | 🌿 *Budding* *(Integrasi Data Lapangan Berjalan)* | [[craft/pin-dinsosp3a-integrasi-kobotoolbox|Progres Integrasi]] · [Buka Peta ↗](https://pin-dinsosp3a.pages.dev/) |
+| **Team-Hub** | Ruang kerja kolaborasi tim terpadu (*tasks*, *messenger*, rapat Jitsi, notulensi berversi, dan arsip CSV). | 🌿 *Budding* *(Uji Coba & Sosialisasi Personal)* | [[craft/team-hub-01-overview|Seri 1–7 Dokumentasi]] · [Buka Workspace ↗](https://team-hub-1pi.pages.dev/) |
+| **Ngamal's Digital Garden** | Taman pengetahuan digital (*second brain*) yang merangkum catatan riset, teknis, dan cetak biru sistem. | 🌳 *Evergreen* *(Aktif Diperbarui)* | [[craft/membangun-taman-digital|Arsitektur Situs]] · [Beranda ↗](https://workers.dev) |
+
+---
+
+### Jelajahi Peta Pengetahuan & Catatan
+
+* **[[knowledge-graph|Knowledge Graph]]** — Peta jaringan keterkaitan seluruh gagasan, cetak biru, dan aplikasi secara visual.
+* **[[mindmap/ekosistem-digital-pelayanan-sosial|Ideas & Insights]]** — Konsep payung mengenai penyatuan data, peta spasial, dan koordinasi tim pelayanan publik.
+* **[[future-blueprint/blueprint-portal-resmi-dinas|Future Blueprint]]** — Peta jalan penyatuan seluruh ekosistem modul ke dalam Portal Resmi Terpadu Dinas.
+* **[[notes/catatan-dapur-teknis-lintas-proyek|Digital Notes]]** — Catatan dapur teknis, refleksi aktualisasi Latsar, dan pembelajaran pengembangan sistem dari lapangan.
