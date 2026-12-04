@@ -158,5 +158,5 @@ Karena `getPublicUrl` digunakan, akses file bergantung pada konfigurasi bucket p
 
 ---
 
-**Navigasi Seri Team-Hub:** [[craft/team-hub-04-core-features|← Bagian 4: Core Features & Implementation]] · **Bagian 5: Database & Backend Engineering** *(Saat Ini)* · *(Bagian 6–7 segera menyusul)*  
+**Navigasi Seri Team-Hub:** [[craft/team-hub-04-core-features|← Bagian 4: Core Features & Implementation]] · **Bagian 5: Database & Backend Engineering** *(Saat Ini)* · [[craft/team-hub-06-technical-review-blueprint|Bagian 6: Technical Review & Future Blueprint →]]  
 Kembali ke [[craft/index|Project Showcase]] atau telusuri keterkaitannya di [[knowledge-graph|Knowledge Graph]].
