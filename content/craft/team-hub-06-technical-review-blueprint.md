@@ -132,5 +132,5 @@ Team-Hub telah memiliki cakupan fitur yang membentuk satu alur kolaborasi: komun
 
 ---
 
-**Navigasi Seri Team-Hub:** [[craft/team-hub-05-database-backend|← Bagian 5: Database & Backend Engineering]] · **Bagian 6: Technical Review & Future Blueprint** *(Saat Ini)* · *(Bagian 7 segera menyusul)*  
+**Navigasi Seri Team-Hub:** [[craft/team-hub-05-database-backend|← Bagian 5: Database & Backend Engineering]] · **Bagian 6: Technical Review & Future Blueprint** *(Saat Ini)* · [[craft/team-hub-07-uji-coba-dan-sosialisasi|Bagian 7: Uji Coba & Sosialisasi →]]  
 Kembali ke [[craft/index|Project Showcase]], tinjau [[future-blueprint/index|Future Blueprint]], atau telusuri [[knowledge-graph|Knowledge Graph]].
