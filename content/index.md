@@ -19,7 +19,7 @@ title: "Welcome to Ngamal's Digital Garden"
     </div>
     <div class="ngamal-project-body">
       <div class="ngamal-project-header">
-        <h3>1. SI-INUK — Sistem Integrasi Navigasi Unit Kesejahteraan Sosial</h3>
+        <h3>SI-INUK — Sistem Integrasi Navigasi Unit Kesejahteraan Sosial</h3>
         <span class="ngamal-status-badge status-evergreen">🌳 Implementasi &amp; Sosialisasi</span>
       </div>
       <p>Sistem informasi yang dikembangkan untuk mendukung digitalisasi data Potensi dan Sumber Kesejahteraan Sosial (PSKS) pada DINSOSP3A Kabupaten Manggarai Barat. Menghadirkan informasi persebaran LKS melalui visualisasi spasial serta fasilitas pemantauan dan pengelolaan data.</p>
@@ -36,7 +36,7 @@ title: "Welcome to Ngamal's Digital Garden"
     </div>
     <div class="ngamal-project-body">
       <div class="ngamal-project-header">
-        <h3>2. PIN DINSOSP3A — Pemetaan Informasi Navigasi (PIN) Berbasis Geospasial</h3>
+        <h3>PIN DINSOSP3A — Pemetaan Informasi Navigasi (PIN) Berbasis Geospasial</h3>
         <span class="ngamal-status-badge status-budding">🌿 Integrasi Data Lapangan Berjalan</span>
       </div>
       <p>Platform informasi dan pemetaan spasial yang menghadirkan visualisasi sebaran informasi seluruh jenis layanan, program kegiatan, bantuan sosial, penanganan bencana, mitra, dan seluruh aktivitas Dinas Sosial P3A di Kabupaten Manggarai Barat.</p>
@@ -53,7 +53,7 @@ title: "Welcome to Ngamal's Digital Garden"
     </div>
     <div class="ngamal-project-body">
       <div class="ngamal-project-header">
-        <h3>3. Team-Hub — All-in-One Team Collaboration Workspace</h3>
+        <h3>Team-Hub — All-in-One Team Collaboration Workspace</h3>
         <span class="ngamal-status-badge status-budding">🌿 Uji Coba &amp; Sosialisasi Personal</span>
       </div>
       <p>Aplikasi ruang kerja digital yang dirancang untuk mengintegrasikan komunikasi, rapat video, kalender, pengelolaan tugas, dan dokumentasi notulensi dalam satu lingkungan kolaborasi.</p>
