@@ -42,7 +42,7 @@ def detect_status(md_text: str) -> str:
 
 ---
 
-### 2. Mengubah Web Menjadi Aplikasi Instalasi Mandiri (PWA) — [[craft/team-hub-rilis-final|Team-Hub v1.0]]
+### 2. Mengubah Web Menjadi Aplikasi Instalasi Mandiri (PWA) — [[craft/team-hub-01-overview|Team-Hub v1.0]]
 **Masalah yang Dihadapi:**  
 Rekan kerja di lapangan membutuhkan akses cepat ke ruang kerja **Team-Hub** dari layar utama ponsel maupun laptop tanpa harus selalu mengetik alamat URL panjang di peramban.
 

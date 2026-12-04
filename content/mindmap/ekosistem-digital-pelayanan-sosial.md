@@ -21,7 +21,7 @@ Transformasi digital di lingkungan pelayanan sosial tidak cukup bertumpu pada sa
    Berfungsi sebagai simpul integrasi data **Potensi dan Sumber Kesejahteraan Sosial (PSKS)** dan **Lembaga Kesejahteraan Sosial (LKS)**. Di sini identitas, legalitas, dan kapasitas mitra pelayanan dicatat secara terstruktur. *(Baca kisah di balik layarnya: [[notes/refleksi-perjalanan-aktualisasi-si-inuk|Catatan Reflektif Perjalanan Aktualisasi SI-INUK]])*.
 2. **Transparansi Spasial Publik — [[craft/pin-dinsosp3a-progres-50|PIN DINSOSP3A]]**  
    Menerjemahkan data program, kegiatan, penyaluran bantuan, dan pendampingan lintas bidang ke dalam **peta informasi publik 12 kecamatan** di Kabupaten Manggarai Barat agar mudah dipantau oleh pimpinan maupun masyarakat.
-3. **Mesin Koordinasi Internal — [[craft/team-hub-rilis-final|Team-Hub v1.0]]**  
+3. **Mesin Koordinasi Internal — [[craft/team-hub-01-overview|Team-Hub v1.0]]**  
    Menjadi ruang kerja kolaborasi harian bagi *Leader* dan anggota tim untuk membagi tugas, mengadakan rapat, mencatat notulensi, serta mengunduh rekap riwayat kegiatan agar eksekusi lapangan tetap terkendali.
 
 ---
@@ -45,7 +45,7 @@ Ketika aplikasi seperti **SI-INUK**, **PIN DINSOSP3A**, dan **Team-Hub** masing-
   * **Beranda Portal Resmi Dinas:** Menyajikan profil organisasi, informasi layanan publik, berita kegiatan, dan transparansi informasi (PPID).
   * **Modul Pendataan & Navigasi Mitra ([[craft/si-inuk|SI-INUK]]):** Gerbang khusus pemutakhiran data kelembagaan PSKS dan LKS secara mandiri.
   * **Modul Peta Informasi Publik ([[craft/pin-dinsosp3a-progres-50|PIN DINSOSP3A]]):** Etalase visual interaktif yang menampilkan sebaran program, bantuan, dan pendampingan di seluruh 12 kecamatan Kabupaten Manggarai Barat.
-  * **Modul Ruang Kerja Internal Pegawai ([[craft/team-hub-rilis-final|Team-Hub]]):** Pintu masuk terproteksi bagi pimpinan dan staf untuk mengoordinasikan tugas, rapat, notulensi, dan laporan kinerja di balik layar.
+  * **Modul Ruang Kerja Internal Pegawai ([[craft/team-hub-01-overview|Team-Hub]]):** Pintu masuk terproteksi bagi pimpinan dan staf untuk mengoordinasikan tugas, rapat, notulensi, dan laporan kinerja di balik layar.
 
 #### Dari Benih Gagasan Menuju Kenyataan
 Saat ini, visi penyatuan ini masih berada pada tahap **benih gagasan (*Seedling*)**. Namun, dengan merancang setiap aplikasi sejak awal menggunakan fondasi teknologi modern yang seragam dan berbasis *cloud*, proses penggabungan menuju satu portal resmi dinas di masa depan akan jauh lebih ringan, terstruktur, dan berkelanjutan.

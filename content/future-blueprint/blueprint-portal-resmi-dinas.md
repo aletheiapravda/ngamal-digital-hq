@@ -30,7 +30,7 @@ Alih-alih mengganti aplikasi yang sudah berjalan, portal utama bertindak sebagai
 3. **Lapisan Gerbang Mitra & Kelembagaan — Integrasi [[craft/si-inuk|SI-INUK]]**
    * Portal khusus bagi **Lembaga Kesejahteraan Sosial (LKS)** dan unsur **PSKS** untuk mendaftarkan profil kelembagaan, memperbarui data legalitas, dan melaporkan layanan secara mandiri.
 
-4. **Lapisan Ruang Kerja Internal — Integrasi [[craft/team-hub-rilis-final|Team-Hub]]**
+4. **Lapisan Ruang Kerja Internal — Integrasi [[craft/team-hub-01-overview|Team-Hub]]**
    * Akses masuk (*Single Sign-On*) terproteksi bagi pimpinan dan staf bidang untuk mengelola pembagian tugas, rapat koordinasi, notulensi, dan riwayat pelaksanaan kegiatan.
 
 ---
