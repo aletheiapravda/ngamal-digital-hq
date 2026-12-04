@@ -85,5 +85,5 @@ Sebuah tim yang baik membutuhkan komunikasi. Sebuah organisasi yang berkembang m
 
 ---
 
-**Navigasi Seri Team-Hub:** **Bagian 1: Project Overview** *(Saat Ini)* · *(Bagian 2–7 segera menyusul)*  
+**Navigasi Seri Team-Hub:** **Bagian 1: Project Overview** *(Saat Ini)* · [[craft/team-hub-02-system-architecture|Bagian 2: System Architecture →]]  
 Kembali ke [[craft/index|Project Showcase]] atau telusuri keterkaitannya di [[knowledge-graph|Knowledge Graph]].
