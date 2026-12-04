@@ -11,7 +11,7 @@ tags:
 
 > **Seri Dokumentasi Team-Hub (Bagian 7 dari 7 — *Tindak Lanjut Evaluasi & Uji Coba Penggunaan*)**  
 > **Status Proyek:** 🌿 *Budding* — Tahap Uji Coba & Sosialisasi Personal  
-> **Akses Aplikasi Live:** [team-hub-1pi.pages.dev](https://pages.dev)  
+> **Akses Aplikasi Live:** [team-hub-1pi.pages.dev](https://team-hub-1pi.pages.dev/)  
 > **Bagian Sebelumnya:** [[craft/team-hub-06-technical-review-blueprint|Bagian 6: Technical Review & Future Blueprint]]
 
 Setiap aplikasi yang dikembangkan tentu memiliki perjalanan—mulai dari gagasan yang ingin diwujudkan, teknologi yang harus dipersiapkan, fitur yang dibangun, hingga berbagai evaluasi agar aplikasi benar-benar memberikan manfaat. Namun, satu bagian terpenting dari perjalanan tersebut adalah **masukan dari orang lain**.
@@ -76,7 +76,7 @@ Setelah menindaklanjuti berbagai masukan teknis, fokus **Team-Hub** kini bergese
 *Antarmuka Overview Dashboard Team-Hub yang menampilkan ringkasan tugas aktif, pemantauan anggota tim, pesan terbaru, dan pintasan cepat agenda rapat.*
 
 > **Ingin Mencoba Ruang Kerja Kolaboratif yang Terpadu?**  
-> Apakah Anda bekerja dalam tim dan membutuhkan ruang kerja digital yang menyatukan pembagian tugas, komunikasi, jadwal rapat, dan notulensi tanpa harus berpindah-pindah aplikasi? **Team-Hub** terbuka untuk Anda coba langsung. Silakan kunjungi **[team-hub-1pi.pages.dev](https://pages.dev)**, buat ruang kerja bersama tim Anda, dan bagikan masukan Anda melalui halaman [[contact|Contact]] agar aplikasi ini terus berkembang sesuai kebutuhan kerja nyata.
+> Apakah Anda bekerja dalam tim dan membutuhkan ruang kerja digital yang menyatukan pembagian tugas, komunikasi, jadwal rapat, dan notulensi tanpa harus berpindah-pindah aplikasi? **Team-Hub** terbuka untuk Anda coba langsung. Silakan kunjungi **[team-hub-1pi.pages.dev](https://team-hub-1pi.pages.dev/)**, buat ruang kerja bersama tim Anda, dan bagikan masukan Anda melalui halaman [[contact|Contact]] agar aplikasi ini terus berkembang sesuai kebutuhan kerja nyata.
 
 ### 8. Sosialisasi Personal: Belum Rilis Resmi, Namun Mulai Diperkenalkan
 
