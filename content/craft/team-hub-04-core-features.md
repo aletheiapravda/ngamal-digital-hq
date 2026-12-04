@@ -202,5 +202,5 @@ Rangkaian fitur Team-Hub membentuk alur yang saling terkait: pengguna masuk, mel
 
 ---
 
-**Navigasi Seri Team-Hub:** [[craft/team-hub-03-development-journey|← Bagian 3: Development Journey]] · **Bagian 4: Core Features & Implementation** *(Saat Ini)* · *(Bagian 5–7 segera menyusul)*  
+**Navigasi Seri Team-Hub:** [[craft/team-hub-03-development-journey|← Bagian 3: Development Journey]] · **Bagian 4: Core Features & Implementation** *(Saat Ini)* · [[craft/team-hub-05-database-backend|Bagian 5: Database & Backend Engineering →]]  
 Kembali ke [[craft/index|Project Showcase]] atau telusuri keterkaitannya di [[knowledge-graph|Knowledge Graph]].

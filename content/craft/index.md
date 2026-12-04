@@ -14,4 +14,5 @@ Daftar karya, aplikasi yang sedang dibangun, serta dokumentasi rekayasa di balik
 - [[craft/team-hub-02-system-architecture|System Architecture: Bagaimana Komponen Team-Hub Saling Terhubung]] *(🌳 Evergreen)*
 - [[craft/team-hub-03-development-journey|Development Journey: Dari Fondasi Kode Menuju Workspace Kolaboratif]] *(🌳 Evergreen)*
 - [[craft/team-hub-04-core-features|Core Features & Implementation: Fitur yang Menggerakkan Team-Hub]] *(🌳 Evergreen)*
+- [[craft/team-hub-05-database-backend|Database & Backend Engineering: Fondasi Data di Balik Team-Hub]] *(🌳 Evergreen)*
 - [[craft/team-hub-rilis-final|Team-Hub v1.0: Resmi Rilis 100% Siap Pakai untuk Kolaborasi Tim]] *(🌳 Evergreen)* — [Live Demo](https://team-hub-1pi.pages.dev/)
