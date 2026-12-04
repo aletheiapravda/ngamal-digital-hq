@@ -71,6 +71,13 @@ Setelah menindaklanjuti berbagai masukan teknis, fokus **Team-Hub** kini bergese
 
 ---
 
+
+![Tampilan Antarmuka Overview Dashboard Team-Hub](/assets/team-hub-dashboard.png)
+*Antarmuka Overview Dashboard Team-Hub yang menampilkan ringkasan tugas aktif, pemantauan anggota tim, pesan terbaru, dan pintasan cepat agenda rapat.*
+
+> **Ingin Mencoba Ruang Kerja Kolaboratif yang Terpadu?**  
+> Apakah Anda bekerja dalam tim dan membutuhkan ruang kerja digital yang menyatukan pembagian tugas, komunikasi, jadwal rapat, dan notulensi tanpa harus berpindah-pindah aplikasi? **Team-Hub** terbuka untuk Anda coba langsung. Silakan kunjungi **[team-hub-1pi.pages.dev](https://pages.dev)**, buat ruang kerja bersama tim Anda, dan bagikan masukan Anda melalui halaman [[contact|Contact]] agar aplikasi ini terus berkembang sesuai kebutuhan kerja nyata.
+
 ### 8. Sosialisasi Personal: Belum Rilis Resmi, Namun Mulai Diperkenalkan
 
 Saat ini, pengenalan **Team-Hub** dilakukan secara personal dan terbatas kepada sejumlah rekan kerja—**belum memasuki tahap peluncuran resmi (*official release*)**. Pendekatan bertahap ini bertujuan mengumpulkan umpan balik langsung dari calon pengguna mengenai bagian mana yang sudah memudahkan pekerjaan dan bagian mana yang masih perlu disempurnakan sebelum diperkenalkan secara resmi ke lingkungan kerja yang lebih luas.
