@@ -1,0 +1,550 @@
+{
+  "nodes": [
+    {
+      "id": "about",
+      "title": "About",
+      "label": "About",
+      "category": "Profil",
+      "color": "#14b8a6",
+      "url": "/about"
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "label": "Contact",
+      "category": "Profil",
+      "color": "#14b8a6",
+      "url": "/contact"
+    },
+    {
+      "id": "craft/membangun-taman-digital",
+      "title": "Membangun Ngamal's Digital Garden: Merancang Rumah Digital dari Nol",
+      "label": "Membangun Ngamal's Digital Garden: Meranca...",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/membangun-taman-digital"
+    },
+    {
+      "id": "craft/pin-dinsosp3a-integrasi-kobotoolbox",
+      "title": "PIN DINSOSP3A (Tahap Integrasi Data): KoboToolbox & Pemutakhiran Lintas Bidang (Rehsos & Dayasos)",
+      "label": "PIN DINSOSP3A (Tahap Integrasi Data): Kobo...",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/pin-dinsosp3a-integrasi-kobotoolbox"
+    },
+    {
+      "id": "craft/pin-dinsosp3a-progres-50",
+      "title": "PIN DINSOSP3A (Progres 50%): Kerangka Aplikasi Siap & Agenda Pengisian Data Lintas Bidang",
+      "label": "PIN DINSOSP3A (Progres 50%): Kerangka Apli...",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/pin-dinsosp3a-progres-50"
+    },
+    {
+      "id": "craft/pin-dinsosp3a",
+      "title": "PIN DINSOSP3A: Peta Informasi Publik & Pemetaan Spasial 12 Kecamatan Manggarai Barat",
+      "label": "PIN DINSOSP3A: Peta Informasi Publik & Pem...",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/pin-dinsosp3a"
+    },
+    {
+      "id": "craft/si-inuk",
+      "title": "SI-INUK: Sistem Integrasi Navigasi Unit Kesejahteraan Sosial (Latsar CPNS 2026)",
+      "label": "SI-INUK: Sistem Integrasi Navigasi Unit Ke...",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/si-inuk"
+    },
+    {
+      "id": "craft/team-hub-01-overview",
+      "title": "Project Overview Team-Hub: Menyatukan Kolaborasi dalam Satu Ruang Kerja Digital",
+      "label": "Project Overview Team-Hub: Menyatukan Kola...",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/team-hub-01-overview"
+    },
+    {
+      "id": "craft/team-hub-02-system-architecture",
+      "title": "System Architecture: Bagaimana Komponen Team-Hub Saling Terhubung",
+      "label": "System Architecture: Bagaimana Komponen Te...",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/team-hub-02-system-architecture"
+    },
+    {
+      "id": "craft/team-hub-03-development-journey",
+      "title": "Development Journey: Dari Fondasi Kode Menuju Workspace Kolaboratif",
+      "label": "Development Journey: Dari Fondasi Kode Men...",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/team-hub-03-development-journey"
+    },
+    {
+      "id": "craft/team-hub-04-core-features",
+      "title": "Core Features & Implementation: Fitur yang Menggerakkan Team-Hub",
+      "label": "Core Features & Implementation: Fitur yang...",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/team-hub-04-core-features"
+    },
+    {
+      "id": "craft/team-hub-05-database-backend",
+      "title": "Database & Backend Engineering: Fondasi Data di Balik Team-Hub",
+      "label": "Database & Backend Engineering: Fondasi Da...",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/team-hub-05-database-backend"
+    },
+    {
+      "id": "craft/team-hub-06-technical-review-blueprint",
+      "title": "Para Sahabat: Technical Review & Future Blueprint",
+      "label": "Para Sahabat: Technical Review & Future Bl...",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/team-hub-06-technical-review-blueprint"
+    },
+    {
+      "id": "craft/team-hub-07-uji-coba-dan-sosialisasi",
+      "title": "Team-Hub: Dari Masukan Para Sahabat Menuju Uji Coba Penggunaan",
+      "label": "Team-Hub: Dari Masukan Para Sahabat Menuju...",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/team-hub-07-uji-coba-dan-sosialisasi"
+    },
+    {
+      "id": "future-blueprint/blueprint-pin-dinsosp3a",
+      "title": "Future Blueprint: Peta Jalan Pengembangan PIN DINSOSP3A",
+      "label": "Future Blueprint: Peta Jalan Pengembangan ...",
+      "category": "Future Blueprint",
+      "color": "#38bdf8",
+      "url": "/future-blueprint/blueprint-pin-dinsosp3a"
+    },
+    {
+      "id": "future-blueprint/blueprint-portal-resmi-dinas",
+      "title": "Future Blueprint: Portal Resmi Terpadu Dinas sebagai Rumah Besar Ekosistem Digital",
+      "label": "Future Blueprint: Portal Resmi Terpadu Din...",
+      "category": "Future Blueprint",
+      "color": "#38bdf8",
+      "url": "/future-blueprint/blueprint-portal-resmi-dinas"
+    },
+    {
+      "id": "future-blueprint/blueprint-si-inuk",
+      "title": "Future Blueprint: Peta Jalan Ekosistem Terpadu SI-INUK",
+      "label": "Future Blueprint: Peta Jalan Ekosistem Ter...",
+      "category": "Future Blueprint",
+      "color": "#38bdf8",
+      "url": "/future-blueprint/blueprint-si-inuk"
+    },
+    {
+      "id": "index",
+      "title": "Welcome to Ngamal's Digital Garden",
+      "label": "Welcome to Ngamal's Digital Garden",
+      "category": "Root",
+      "color": "#10b981",
+      "url": "/index"
+    },
+    {
+      "id": "mindmap/arsitektur-pwa-kolaborasi",
+      "title": "Arsitektur PWA untuk Kolaborasi Tim Lintas Perangkat",
+      "label": "Arsitektur PWA untuk Kolaborasi Tim Lintas...",
+      "category": "Ideas & Insights",
+      "color": "#f59e0b",
+      "url": "/mindmap/arsitektur-pwa-kolaborasi"
+    },
+    {
+      "id": "mindmap/ekosistem-digital-pelayanan-sosial",
+      "title": "Ekosistem Digital Pelayanan Sosial: Menghubungkan Data, Peta Spasial, dan Koordinasi Tim",
+      "label": "Ekosistem Digital Pelayanan Sosial: Menghu...",
+      "category": "Ideas & Insights",
+      "color": "#f59e0b",
+      "url": "/mindmap/ekosistem-digital-pelayanan-sosial"
+    },
+    {
+      "id": "mindmap/konsep-second-brain",
+      "title": "Konsep Second Brain & Taman Digital",
+      "label": "Konsep Second Brain & Taman Digital",
+      "category": "Ideas & Insights",
+      "color": "#f59e0b",
+      "url": "/mindmap/konsep-second-brain"
+    },
+    {
+      "id": "mindmap/mindmap-si-inuk",
+      "title": "MindMap: Ekosistem, Alur Proses & Arsitektur Sistem SI-INUK",
+      "label": "MindMap: Ekosistem, Alur Proses & Arsitekt...",
+      "category": "Ideas & Insights",
+      "color": "#f59e0b",
+      "url": "/mindmap/mindmap-si-inuk"
+    },
+    {
+      "id": "mindmap/pemetaan-spasial-layanan-publik",
+      "title": "Mengapa Visualisasi Peta Penting untuk Transparansi Layanan Publik",
+      "label": "Mengapa Visualisasi Peta Penting untuk Tra...",
+      "category": "Ideas & Insights",
+      "color": "#f59e0b",
+      "url": "/mindmap/pemetaan-spasial-layanan-publik"
+    },
+    {
+      "id": "notes/catatan-dapur-teknis-lintas-proyek",
+      "title": "Catatan Dapur Teknis: Otomatisasi Indeks, PWA, Keamanan Spasial, dan Hak Akses Lintas Proyek",
+      "label": "Catatan Dapur Teknis: Otomatisasi Indeks, ...",
+      "category": "Digital Notes",
+      "color": "#c084fc",
+      "url": "/notes/catatan-dapur-teknis-lintas-proyek"
+    },
+    {
+      "id": "notes/catatan-database-si-inuk",
+      "title": "Catatan Database SI-INUK: Arsitektur Backend, Model Relasional, & Keamanan RLS",
+      "label": "Catatan Database SI-INUK: Arsitektur Backe...",
+      "category": "Digital Notes",
+      "color": "#c084fc",
+      "url": "/notes/catatan-database-si-inuk"
+    },
+    {
+      "id": "notes/catatan-reflektif-proses-digital-garden",
+      "title": "Dari Pemula ke Full-Stack: Catatan Reflektif Merakit Taman Digital & PIN DINSOSP3A",
+      "label": "Dari Pemula ke Full-Stack: Catatan Reflekt...",
+      "category": "Digital Notes",
+      "color": "#c084fc",
+      "url": "/notes/catatan-reflektif-proses-digital-garden"
+    },
+    {
+      "id": "notes/development-journey-si-inuk",
+      "title": "Development Journey SI-INUK: Dari Pemetaan Wilayah Menuju Layanan Digital Terpadu",
+      "label": "Development Journey SI-INUK: Dari Pemetaan...",
+      "category": "Digital Notes",
+      "color": "#c084fc",
+      "url": "/notes/development-journey-si-inuk"
+    },
+    {
+      "id": "notes/refleksi-perjalanan-aktualisasi-si-inuk",
+      "title": "Catatan Reflektif Perjalanan Aktualisasi: Dari Penugasan Hingga Terwujudnya SI-INUK",
+      "label": "Catatan Reflektif Perjalanan Aktualisasi: ...",
+      "category": "Digital Notes",
+      "color": "#c084fc",
+      "url": "/notes/refleksi-perjalanan-aktualisasi-si-inuk"
+    }
+  ],
+  "links": [
+    {
+      "source": "about",
+      "target": "craft/si-inuk",
+      "label": "Terkait"
+    },
+    {
+      "source": "about",
+      "target": "craft/pin-dinsosp3a",
+      "label": "Terkait"
+    },
+    {
+      "source": "about",
+      "target": "future-blueprint/blueprint-pin-dinsosp3a",
+      "label": "Arah Integrasi"
+    },
+    {
+      "source": "about",
+      "target": "craft/team-hub-01-overview",
+      "label": "Terkait"
+    },
+    {
+      "source": "contact",
+      "target": "index",
+      "label": "Terkait"
+    },
+    {
+      "source": "contact",
+      "target": "about",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/membangun-taman-digital",
+      "target": "craft/team-hub-01-overview",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/membangun-taman-digital",
+      "target": "craft/pin-dinsosp3a",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/membangun-taman-digital",
+      "target": "index",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/pin-dinsosp3a-integrasi-kobotoolbox",
+      "target": "craft/pin-dinsosp3a-progres-50",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/pin-dinsosp3a-integrasi-kobotoolbox",
+      "target": "craft/pin-dinsosp3a",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/pin-dinsosp3a-progres-50",
+      "target": "craft/pin-dinsosp3a",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/pin-dinsosp3a-progres-50",
+      "target": "future-blueprint/blueprint-pin-dinsosp3a",
+      "label": "Arah Integrasi"
+    },
+    {
+      "source": "craft/pin-dinsosp3a",
+      "target": "mindmap/ekosistem-digital-pelayanan-sosial",
+      "label": "Mewadahi"
+    },
+    {
+      "source": "craft/si-inuk",
+      "target": "notes/refleksi-perjalanan-aktualisasi-si-inuk",
+      "label": "Teknis & Refleksi"
+    },
+    {
+      "source": "craft/si-inuk",
+      "target": "index",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/si-inuk",
+      "target": "notes/catatan-database-si-inuk",
+      "label": "Teknis & Refleksi"
+    },
+    {
+      "source": "craft/si-inuk",
+      "target": "notes/development-journey-si-inuk",
+      "label": "Teknis & Refleksi"
+    },
+    {
+      "source": "craft/team-hub-01-overview",
+      "target": "craft/team-hub-02-system-architecture",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-02-system-architecture",
+      "target": "craft/team-hub-01-overview",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-02-system-architecture",
+      "target": "craft/team-hub-03-development-journey",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-03-development-journey",
+      "target": "craft/team-hub-02-system-architecture",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-03-development-journey",
+      "target": "craft/team-hub-04-core-features",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-04-core-features",
+      "target": "craft/team-hub-03-development-journey",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-04-core-features",
+      "target": "craft/team-hub-05-database-backend",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-05-database-backend",
+      "target": "craft/team-hub-04-core-features",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-05-database-backend",
+      "target": "craft/team-hub-06-technical-review-blueprint",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-06-technical-review-blueprint",
+      "target": "craft/team-hub-05-database-backend",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-06-technical-review-blueprint",
+      "target": "craft/team-hub-07-uji-coba-dan-sosialisasi",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-07-uji-coba-dan-sosialisasi",
+      "target": "craft/team-hub-06-technical-review-blueprint",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-07-uji-coba-dan-sosialisasi",
+      "target": "contact",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-07-uji-coba-dan-sosialisasi",
+      "target": "craft/team-hub-01-overview",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-07-uji-coba-dan-sosialisasi",
+      "target": "craft/team-hub-02-system-architecture",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-07-uji-coba-dan-sosialisasi",
+      "target": "craft/team-hub-03-development-journey",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-07-uji-coba-dan-sosialisasi",
+      "target": "craft/team-hub-04-core-features",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/team-hub-07-uji-coba-dan-sosialisasi",
+      "target": "craft/team-hub-05-database-backend",
+      "label": "Terkait"
+    },
+    {
+      "source": "future-blueprint/blueprint-pin-dinsosp3a",
+      "target": "craft/pin-dinsosp3a",
+      "label": "Terkait"
+    },
+    {
+      "source": "future-blueprint/blueprint-portal-resmi-dinas",
+      "target": "mindmap/ekosistem-digital-pelayanan-sosial",
+      "label": "Gagasan Payung"
+    },
+    {
+      "source": "future-blueprint/blueprint-portal-resmi-dinas",
+      "target": "craft/pin-dinsosp3a-progres-50",
+      "label": "Terkait"
+    },
+    {
+      "source": "future-blueprint/blueprint-portal-resmi-dinas",
+      "target": "craft/si-inuk",
+      "label": "Terkait"
+    },
+    {
+      "source": "future-blueprint/blueprint-portal-resmi-dinas",
+      "target": "craft/team-hub-01-overview",
+      "label": "Terkait"
+    },
+    {
+      "source": "future-blueprint/blueprint-si-inuk",
+      "target": "craft/si-inuk",
+      "label": "Terkait"
+    },
+    {
+      "source": "future-blueprint/blueprint-si-inuk",
+      "target": "mindmap/mindmap-si-inuk",
+      "label": "Gagasan Payung"
+    },
+    {
+      "source": "future-blueprint/blueprint-si-inuk",
+      "target": "craft/pin-dinsosp3a",
+      "label": "Terkait"
+    },
+    {
+      "source": "mindmap/arsitektur-pwa-kolaborasi",
+      "target": "craft/team-hub-01-overview",
+      "label": "Terkait"
+    },
+    {
+      "source": "mindmap/ekosistem-digital-pelayanan-sosial",
+      "target": "craft/si-inuk",
+      "label": "Terkait"
+    },
+    {
+      "source": "mindmap/ekosistem-digital-pelayanan-sosial",
+      "target": "notes/refleksi-perjalanan-aktualisasi-si-inuk",
+      "label": "Teknis & Refleksi"
+    },
+    {
+      "source": "mindmap/ekosistem-digital-pelayanan-sosial",
+      "target": "craft/pin-dinsosp3a-progres-50",
+      "label": "Terkait"
+    },
+    {
+      "source": "mindmap/ekosistem-digital-pelayanan-sosial",
+      "target": "craft/team-hub-01-overview",
+      "label": "Terkait"
+    },
+    {
+      "source": "mindmap/ekosistem-digital-pelayanan-sosial",
+      "target": "future-blueprint/blueprint-portal-resmi-dinas",
+      "label": "Arah Integrasi"
+    },
+    {
+      "source": "mindmap/konsep-second-brain",
+      "target": "craft/membangun-taman-digital",
+      "label": "Terkait"
+    },
+    {
+      "source": "mindmap/mindmap-si-inuk",
+      "target": "craft/si-inuk",
+      "label": "Terkait"
+    },
+    {
+      "source": "mindmap/mindmap-si-inuk",
+      "target": "future-blueprint/blueprint-si-inuk",
+      "label": "Arah Integrasi"
+    },
+    {
+      "source": "mindmap/pemetaan-spasial-layanan-publik",
+      "target": "craft/pin-dinsosp3a",
+      "label": "Terkait"
+    },
+    {
+      "source": "mindmap/pemetaan-spasial-layanan-publik",
+      "target": "future-blueprint/blueprint-pin-dinsosp3a",
+      "label": "Arah Integrasi"
+    },
+    {
+      "source": "notes/catatan-dapur-teknis-lintas-proyek",
+      "target": "craft/membangun-taman-digital",
+      "label": "Terkait"
+    },
+    {
+      "source": "notes/catatan-dapur-teknis-lintas-proyek",
+      "target": "craft/team-hub-01-overview",
+      "label": "Terkait"
+    },
+    {
+      "source": "notes/catatan-dapur-teknis-lintas-proyek",
+      "target": "craft/pin-dinsosp3a-progres-50",
+      "label": "Terkait"
+    },
+    {
+      "source": "notes/catatan-dapur-teknis-lintas-proyek",
+      "target": "craft/si-inuk",
+      "label": "Terkait"
+    },
+    {
+      "source": "notes/catatan-database-si-inuk",
+      "target": "craft/si-inuk",
+      "label": "Terkait"
+    },
+    {
+      "source": "notes/catatan-reflektif-proses-digital-garden",
+      "target": "mindmap/ekosistem-digital-pelayanan-sosial",
+      "label": "Mewadahi"
+    },
+    {
+      "source": "notes/development-journey-si-inuk",
+      "target": "craft/si-inuk",
+      "label": "Terkait"
+    },
+    {
+      "source": "notes/development-journey-si-inuk",
+      "target": "notes/catatan-database-si-inuk",
+      "label": "Teknis & Refleksi"
+    },
+    {
+      "source": "notes/refleksi-perjalanan-aktualisasi-si-inuk",
+      "target": "craft/si-inuk",
+      "label": "Terkait"
+    }
+  ]
+}

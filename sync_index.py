@@ -64,3 +64,4 @@ update_folder_index(
     "Cetak Biru & Peta Jalan Utama",
     "Peta jalan, visi jangka panjang, dan rancangan arsitektur sistem yang sedang disiapkan untuk masa depan."
 )
+import kg_gen; kg_gen.generate_knowledge_graph_json()

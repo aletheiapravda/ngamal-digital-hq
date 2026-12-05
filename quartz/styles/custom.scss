@@ -721,3 +721,13 @@ article img[src*="sosialisasi-eksternal-psks"] {
 .card-blue .ngamal-explore-cta { color: #0284c7; }
 .card-purple .ngamal-explore-cta { color: #9333ea; }
 @media (max-width: 640px) { .ngamal-explore-grid { grid-template-columns: 1fr; } }
+
+/* NGAMAL_KNOWLEDGE_GRAPH_CANVAS */
+#ngamal-kg-wrapper { margin: 1rem 0 1.5rem 0; border-radius: 16px; overflow: hidden; background: radial-gradient(circle at center, #111827 0%, #090d16 100%); border: 1px solid rgba(56,189,248,0.28); }
+#ngamal-kg-toolbar { display: flex; flex-wrap: wrap; gap: 0.45rem; padding: 0.85rem 1rem; background: rgba(15,23,42,0.9); border-bottom: 1px solid rgba(148,163,184,0.16); }
+.kg-filter { background: #1e293b; color: #cbd5e1; border: 1px solid rgba(148,163,184,0.3); border-radius: 999px; padding: 0.25rem 0.75rem; font-size: 0.75rem; font-weight: 600; cursor: pointer; }
+.kg-filter.active, .kg-filter:hover { background: #10b981; color: #052e16; border-color: #34d399; }
+#ngamal-kg-stage { position: relative; width: 100%; min-height: 450px; }
+#ngamal-kg-svg { width: 100%; height: auto; display: block; }
+#ngamal-kg-tooltip { display: none; position: absolute; bottom: 12px; left: 12px; background: rgba(15,23,42,0.95); color: #f8fafc; border: 1px solid rgba(56,189,248,0.4); padding: 0.45rem 0.8rem; border-radius: 10px; font-size: 0.8rem; pointer-events: none; }
+#ngamal-kg-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; padding: 0.65rem 1rem; background: rgba(15,23,42,0.9); color: #94a3b8; font-size: 0.75rem; }
