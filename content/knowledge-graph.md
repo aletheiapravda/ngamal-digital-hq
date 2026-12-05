@@ -97,7 +97,7 @@ Peta jaringan interaktif di bawah ini memetakan **seluruh simpul artikel dan rel
       return pt.matrixTransform(svg.getScreenCTM().inverse());
     }
     const nEls = nodes.map(n => {
-      const g = document.createElementNS(ns, "g"); g.style.cursor = "pointer";
+      const g = document.createElementNS(ns, "g"); g.classList.add("kg-node");
       const w = Math.min(190, Math.max(110, n.label.length * 5.5 + 22));
       const rect = document.createElementNS(ns, "rect");
       rect.setAttribute("x", -w/2); rect.setAttribute("y", -14); rect.setAttribute("width", w); rect.setAttribute("height", 28); rect.setAttribute("rx", 14);
@@ -113,11 +113,12 @@ Peta jaringan interaktif di bawah ini memetakan **seluruh simpul artikel dan rel
       };
       g.onmouseleave = () => { hovered = null; tip.style.display = "none"; draw(); };
       g.onpointerdown = e => {
-        if (e.button !== 0) return;
         e.stopPropagation();
+        if (e.button !== 0) return;
         nodeDrag = { n, moved: false, sx: e.clientX, sy: e.clientY };
       };
-      g.onclick = () => {
+      g.onclick = e => {
+        e.stopPropagation();
         if (suppressClick) { suppressClick = false; return; }
         window.location.href = n.url;
       };

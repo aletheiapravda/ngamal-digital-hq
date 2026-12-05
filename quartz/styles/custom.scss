@@ -786,6 +786,10 @@ article img[src*="sosialisasi-eksternal-psks"] {
   cursor: grabbing;
 }
 
+#ngamal-kg-svg .kg-node {
+  cursor: pointer;
+}
+
 #ngamal-kg-svg g {
   transition: opacity 0.2s ease;
 }
