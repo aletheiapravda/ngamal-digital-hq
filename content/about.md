@@ -9,7 +9,7 @@ comments: false
     <div class="ngamal-about-intro">
       <p class="ngamal-about-tagline">Think. Build. Connect. Grow.</p>
       <h2 id="about-name">Derry Ngamal</h2>
-      <p class="ngamal-about-role">Penyuluh Sosial Ahli Pertama · Pembelajar Teknologi</p>
+      <p class="ngamal-about-role">Penyuluh Sosial | Digital Innovation Enthusiast</p>
       <p class="ngamal-about-summary">Saya percaya bahwa proses belajar dan berinovasi selalu berawal dari rasa ingin tahu dan keberanian untuk mencoba. Berangkat dari pengalaman dalam pendampingan sosial dan riset lapangan, saya mulai mengeksplorasi teknologi digital untuk mengembangkan gagasan, mendokumentasikan pengetahuan, serta membangun berbagai alat bantu sederhana yang dapat mendukung pekerjaan dan meningkatkan kualitas pelayanan publik.</p>
     </div>
   </div>
