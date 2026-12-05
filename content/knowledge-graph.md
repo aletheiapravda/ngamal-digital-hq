@@ -48,7 +48,7 @@ Peta jaringan interaktif di bawah ini memetakan **seluruh simpul artikel dan rel
       }
       for (const n of nodes) { n.x = Math.max(100, Math.min(W - 100, n.x)); n.y = Math.max(40, Math.min(H - 40, n.y)); }
     }
-    const ns = "http://w3.org";
+    const ns = "http://www.w3.org/2000/svg";
     svg.innerHTML = `<defs><marker id="kg-arr" viewBox="0 0 10 10" refX="25" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="rgba(148,163,184,0.65)"/></marker></defs>`;
     const lLayer = document.createElementNS(ns, "g"), nLayer = document.createElementNS(ns, "g");
     svg.appendChild(lLayer); svg.appendChild(nLayer);
