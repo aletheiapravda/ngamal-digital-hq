@@ -79,3 +79,4 @@ Kembali ke [[craft/index|Project Showcase]] atau jelajahi karya lainnya di [[ind
 
 ### Dokumentasi Teknis Terkait
 - [[notes/catatan-database-si-inuk|Catatan Database SI-INUK: Arsitektur Backend, Model Relasional, & Keamanan RLS]]
+- [[notes/development-journey-si-inuk|Development Journey SI-INUK: Dari Pemetaan Wilayah Menuju Layanan Digital Terpadu]]
