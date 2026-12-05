@@ -287,43 +287,395 @@ button.reader-mode {
   }
 }
 
-/* Tata Letak Foto Profil Elegan di Halaman About */
-.ngamal-profile-header {
+/* ABOUT_PROFILE_HERO_AND_CAREER */
+.ngamal-about-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.95fr);
+  gap: 1.5rem 2rem;
+  overflow: hidden;
+  margin: 0.5rem 0 2rem;
+  padding: clamp(1.25rem, 3.5vw, 2.5rem);
+  border: 1px solid rgba(221, 183, 111, 0.32);
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at 86% 20%, rgba(196, 151, 77, 0.19), transparent 34%),
+    radial-gradient(ellipse at 10% 100%, rgba(50, 89, 117, 0.2), transparent 42%),
+    linear-gradient(135deg, #101b2c 0%, #0b1422 55%, #111a28 100%);
+  box-shadow: 0 18px 48px rgba(9, 17, 29, 0.2), inset 0 1px rgba(255, 255, 255, 0.04);
+  color: #e8edf4;
+}
+
+.ngamal-about-hero::before {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 45px rgba(218, 174, 99, 0.07);
+  content: "";
+  pointer-events: none;
+}
+
+.ngamal-about-hero-main,
+.ngamal-about-dashboard,
+.ngamal-about-focus {
+  position: relative;
+  z-index: 1;
+}
+
+.ngamal-about-identity {
   display: flex;
   align-items: center;
-  gap: 1.5rem;
-  margin: 1rem 0 1.75rem 0;
-  padding: 1.1rem;
+  gap: 0.85rem;
+  margin-bottom: 1.4rem;
+}
+
+.ngamal-about-monogram {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border: 1px solid rgba(226, 190, 123, 0.58);
   border-radius: 14px;
-  background-color: rgba(128, 128, 128, 0.05);
-  border: 1px solid rgba(128, 128, 128, 0.16);
+  background: linear-gradient(145deg, rgba(220, 179, 105, 0.2), rgba(220, 179, 105, 0.04));
+  box-shadow: 0 0 24px rgba(208, 164, 87, 0.12);
+  color: #e4c487;
+  font-family: var(--headerFont);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
 }
 
-.ngamal-profile-photo {
-  width: 135px !important;
-  height: 165px !important;
-  object-fit: cover !important;
-  object-position: center top !important;
-  border-radius: 12px !important;
-  flex-shrink: 0 !important;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14) !important;
+.ngamal-about-eyebrow,
+.ngamal-about-card-label {
+  color: #d3b77f;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.ngamal-about-hero h2 {
+  margin: 0 0 0.45rem !important;
+  color: #f5f0e5;
+  font-family: var(--headerFont);
+  font-size: clamp(2.35rem, 5vw, 3.7rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+
+.ngamal-about-role {
+  margin: 0 0 1rem !important;
+  color: #dfc58e;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.ngamal-about-summary {
+  max-width: 38rem;
   margin: 0 !important;
+  color: #c4cfdb;
+  font-size: 0.96rem;
+  line-height: 1.75;
 }
 
-.ngamal-profile-intro p {
-  margin: 0 !important;
-  line-height: 1.65 !important;
+.ngamal-about-highlight {
+  margin: 1.35rem 0 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(220, 179, 105, 0.48);
+  border-radius: 12px;
+  background: rgba(219, 174, 95, 0.075);
+  box-shadow: 0 0 22px rgba(208, 164, 87, 0.09), inset 0 0 16px rgba(208, 164, 87, 0.035);
+  color: #f0dfbb;
+  font-family: var(--headerFont);
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.55;
 }
 
-@media all and (max-width: 650px) {
-  .ngamal-profile-header {
-    flex-direction: column;
-    text-align: center;
-    gap: 1rem;
+.ngamal-about-domain {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #d4bd8c !important;
+  font-size: 0.78rem;
+  text-decoration-color: rgba(212, 189, 140, 0.45) !important;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.ngamal-about-domain:hover {
+  color: #fff0c8 !important;
+}
+
+.ngamal-about-dashboard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: 0.3rem 0.2rem;
+}
+
+.ngamal-about-welcome,
+.ngamal-about-stats,
+.ngamal-about-showcase {
+  border: 1px solid rgba(220, 230, 241, 0.14);
+  border-radius: 15px;
+  background: linear-gradient(140deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.035));
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16), inset 0 1px rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(12px);
+}
+
+.ngamal-about-welcome {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1rem 1.1rem;
+}
+
+.ngamal-about-welcome strong {
+  max-width: 16rem;
+  color: #f2f4f7;
+  font-family: var(--headerFont);
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.ngamal-about-welcome-mark {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.9rem;
+  color: #dfc17f;
+  font-size: 1.6rem;
+}
+
+.ngamal-about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.35rem;
+  padding: 0.95rem 0.6rem;
+}
+
+.ngamal-about-stats div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  text-align: center;
+}
+
+.ngamal-about-stats div + div {
+  border-left: 1px solid rgba(220, 230, 241, 0.14);
+}
+
+.ngamal-about-stats strong {
+  color: #e6c982;
+  font-family: var(--headerFont);
+  font-size: clamp(1.45rem, 3vw, 1.9rem);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.ngamal-about-stats span {
+  color: #c4cfdb;
+  font-size: 0.65rem;
+  line-height: 1.35;
+}
+
+.ngamal-about-showcase {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.9rem 1.1rem;
+  color: inherit !important;
+  text-decoration: none !important;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.ngamal-about-showcase:hover {
+  transform: translateY(-2px);
+  border-color: rgba(220, 179, 105, 0.55);
+}
+
+.ngamal-about-showcase > strong {
+  color: #f0dfbb;
+  font-family: var(--headerFont);
+  font-size: 1.05rem;
+}
+
+.ngamal-about-showcase > span:last-child {
+  color: #c4cfdb;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.ngamal-about-showcase > span:last-child span {
+  color: #dfc17f;
+}
+
+.ngamal-about-focus {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid rgba(220, 230, 241, 0.12);
+}
+
+.ngamal-about-focus span {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid rgba(220, 179, 105, 0.33);
+  border-radius: 999px;
+  background: rgba(220, 179, 105, 0.045);
+  color: #d9c99f;
+  font-size: 0.7rem;
+  line-height: 1.35;
+}
+
+.ngamal-career {
+  margin: 1.4rem 0 2rem;
+}
+
+.ngamal-career > h3 {
+  margin-bottom: 0.5rem !important;
+}
+
+.ngamal-career-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin: 1.3rem 0 0 0.4rem;
+  padding-left: 1.35rem;
+}
+
+.ngamal-career-timeline::before {
+  position: absolute;
+  top: 0.7rem;
+  bottom: 0.7rem;
+  left: 0;
+  width: 1px;
+  background: linear-gradient(180deg, #b99552, rgba(128, 128, 128, 0.22));
+  content: "";
+}
+
+.ngamal-career-entry {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(125px, 0.25fr) minmax(0, 1fr);
+  gap: 0.35rem 1rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 13px;
+  background: var(--light);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.035);
+}
+
+.ngamal-career-entry::before {
+  position: absolute;
+  top: 1.3rem;
+  left: -1.72rem;
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--light);
+  border-radius: 50%;
+  background: #b99552;
+  box-shadow: 0 0 0 1px #b99552;
+  content: "";
+}
+
+.ngamal-career-period {
+  padding-top: 0.15rem;
+  color: #987638;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.ngamal-career-entry h4 {
+  margin: 0 0 0.25rem !important;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.ngamal-career-entry p {
+  margin: 0.35rem 0 0 !important;
+  line-height: 1.7;
+}
+
+.ngamal-career-entry .ngamal-career-org {
+  margin-top: 0 !important;
+  color: var(--secondary);
+  font-size: 0.85rem;
+}
+
+:root[saved-theme="dark"] .ngamal-career-entry {
+  border-color: rgba(148, 163, 184, 0.24);
+  background: rgba(30, 41, 59, 0.42);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+:root[saved-theme="dark"] .ngamal-career-period {
+  color: #dfc17f;
+}
+
+@media (max-width: 760px) {
+  .ngamal-about-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.15rem;
+    padding: 1.25rem;
   }
-  .ngamal-profile-photo {
-    width: 150px !important;
-    height: 185px !important;
+
+  .ngamal-about-dashboard {
+    padding: 0;
+  }
+
+  .ngamal-about-focus {
+    padding-top: 0.85rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .ngamal-about-identity {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+  }
+
+  .ngamal-about-eyebrow {
+    font-size: 0.58rem;
+    letter-spacing: 0.12em;
+  }
+
+  .ngamal-about-role {
+    font-size: 0.83rem;
+  }
+
+  .ngamal-about-stats {
+    padding-right: 0.3rem;
+    padding-left: 0.3rem;
+  }
+
+  .ngamal-about-stats span {
+    font-size: 0.59rem;
+  }
+
+  .ngamal-career-timeline {
+    margin-left: 0.2rem;
+    padding-left: 1.15rem;
+  }
+
+  .ngamal-career-entry {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.25rem;
+    padding: 0.9rem;
+  }
+
+  .ngamal-career-entry::before {
+    left: -1.52rem;
   }
 }
 
