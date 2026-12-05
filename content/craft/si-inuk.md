@@ -74,3 +74,8 @@ Kini, **SI-INUK** telah melewati masa tugas Latsar dan berdiri sebagai sistem ya
 ---
 
 Kembali ke [[craft/index|Project Showcase]] atau jelajahi karya lainnya di [[index|Ngamal's Digital Garden]].
+
+---
+
+### Dokumentasi Teknis Terkait
+- [[notes/catatan-database-si-inuk|Catatan Database SI-INUK: Arsitektur Backend, Model Relasional, & Keamanan RLS]]
