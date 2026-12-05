@@ -7,7 +7,7 @@ comments: false
   <div class="ngamal-about-hero-main">
     <div class="ngamal-about-identity">
       <span class="ngamal-about-monogram">DN</span>
-      <span class="ngamal-about-eyebrow">CRAFTING PUBLIC DIGITAL SOLUTIONS</span>
+      <span class="ngamal-about-eyebrow">LEARNING, DOCUMENTING & SERVING</span>
     </div>
     <h2>Derry Ngamal</h2>
     <p class="ngamal-about-role">Penyuluh Sosial Ahli Pertama · DINSOSP3A Kab. Manggarai Barat</p>
