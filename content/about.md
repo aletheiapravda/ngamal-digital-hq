@@ -44,7 +44,7 @@ comments: false
         <strong>Team Lead, Peneliti Lapangan, &amp; Penjual Kopi</strong>
       </span>
     </summary>
-    <p>Memimpin tim, mengelola data, dan melakukan riset lapangan bermitra dengan Bank Indonesia (BI), Kementerian ATR/BPN, Kemenparekraf, Universitas Gadjah Mada (UGM), Surveyor Indonesia, dan BISAID.</p>
+    <p>Memimpin tim, mengelola data, dan melakukan riset lapangan serta telah bermitra dengan berbagai pihak seperti: Bank Indonesia (BI), Kementerian ATR/BPN, Kemenparekraf, Universitas Gadjah Mada (UGM), Surveyor Indonesia, dan BISAID. Selain itu saya juga penjual kopi yang handal.</p>
   </details>
 
   <details class="ngamal-career-entry">
@@ -58,15 +58,6 @@ comments: false
     <p>Penggalian gagasan, perencanaan, pengawasan, dan evaluasi Dana Desa Kec. Boleng; pemetaan potensi desa; pembentukan BUMDes; pelaporan SISKEUDes; dan pendataan SDGs Desa.</p>
   </details>
 
-  <details class="ngamal-career-entry">
-    <summary>
-      <span class="ngamal-career-period">2015–2018</span>
-      <span class="ngamal-career-heading">
-        <strong>Staf Lapangan DPR-RI</strong>
-      </span>
-    </summary>
-    <p>Menyerap aspirasi masyarakat, menjembatani komunikasi konstituen di lapangan, serta mengawal berbagai program pemberdayaan masyarakat di daerah pemilihan.</p>
-  </details>
 </div>
 
   </section>
