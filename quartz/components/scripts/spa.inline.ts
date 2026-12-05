@@ -389,7 +389,6 @@ if (!customElements.get("route-announcer")) {
     const html = `
     <div class="ngamal-sb-list">
       <a href="/" class="ngamal-sb-link"><span class="ngamal-sb-title">Home</span><span class="ngamal-sb-sub">Beranda utama</span></a>
-      <a href="/about" class="ngamal-sb-link"><span class="ngamal-sb-title">About</span><span class="ngamal-sb-sub">Profil dan perjalanan</span></a>
       <div class="ngamal-sb-divider"></div>
       <button type="button" class="ngamal-sb-dropdown-btn" aria-expanded="true">
         <span>EXPLORE</span>
@@ -403,6 +402,7 @@ if (!customElements.get("route-announcer")) {
         <a href="/notes/" class="ngamal-sb-link"><span class="ngamal-sb-title">Digital Notes</span><span class="ngamal-sb-sub">Catatan dan dokumentasi</span></a>
       </div>
       <div class="ngamal-sb-divider"></div>
+      <a href="/about" class="ngamal-sb-link"><span class="ngamal-sb-title">About</span><span class="ngamal-sb-sub">Profil dan perjalanan</span></a>
       <a href="/contact" class="ngamal-sb-link"><span class="ngamal-sb-title">Contact</span><span class="ngamal-sb-sub">Hubungi saya</span></a>
     </div>`
 
