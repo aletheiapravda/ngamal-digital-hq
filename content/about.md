@@ -10,7 +10,7 @@ comments: false
       <p class="ngamal-about-tagline">Think. Build. Connect. Grow.</p>
       <h2 id="about-name">Derry Ngamal</h2>
       <p class="ngamal-about-role">Penyuluh Sosial Ahli Pertama · Pembelajar Teknologi</p>
-      <p class="ngamal-about-summary">Saya masih terus belajar dari nol dalam dunia teknologi digital. Berangkat dari kerja pendampingan sosial dan riset lapangan, saya mencoba merakit catatan serta alat bantu digital sederhana untuk memudahkan pekerjaan sehari-hari.</p>
+      <p class="ngamal-about-summary">Saya percaya bahwa proses belajar dan berinovasi selalu berawal dari rasa ingin tahu dan keberanian untuk mencoba. Berangkat dari pengalaman dalam pendampingan sosial dan riset lapangan, saya mulai mengeksplorasi teknologi digital untuk mengembangkan gagasan, mendokumentasikan pengetahuan, serta membangun berbagai alat bantu sederhana yang dapat mendukung pekerjaan dan meningkatkan kualitas pelayanan publik.</p>
     </div>
   </div>
 
@@ -34,7 +34,7 @@ comments: false
         <span class="ngamal-career-org">Dinas Sosial P3A Kab. Manggarai Barat</span>
       </span>
     </summary>
-    <p>Penyuluhan dan pendampingan sosial bagi masyarakat dan unsur PSKS, serta belajar membangun ekosistem digital sederhana SI-INUK, PIN DINSOSP3A, dan Team-Hub.</p>
+    <p>Belajar Menjadi Pelayan Rakyat yang BerAKHLAK</p>
   </details>
 
   <details class="ngamal-career-entry">

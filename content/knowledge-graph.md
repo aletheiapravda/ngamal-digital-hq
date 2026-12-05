@@ -83,6 +83,7 @@ Peta jaringan interaktif di bawah ini memetakan **seluruh simpul artikel dan rel
     viewport.appendChild(lLayer); viewport.appendChild(nLayer); svg.appendChild(viewport);
     const lEls = links.map((l, i) => {
       const path = document.createElementNS(ns, "path");
+      path.classList.add("kg-link");
       path.setAttribute("fill", "none"); path.setAttribute("stroke", l.s.color || l.t.color || "#94a3b8");
       path.setAttribute("stroke-width", "1.6"); path.setAttribute("stroke-linecap", "round");
       path.setAttribute("filter", "url(#kg-glow)");
@@ -100,10 +101,12 @@ Peta jaringan interaktif di bawah ini memetakan **seluruh simpul artikel dan rel
       const g = document.createElementNS(ns, "g"); g.classList.add("kg-node");
       const w = Math.min(190, Math.max(110, n.label.length * 5.5 + 22));
       const rect = document.createElementNS(ns, "rect");
+      rect.classList.add("kg-node-pill");
       rect.setAttribute("x", -w/2); rect.setAttribute("y", -14); rect.setAttribute("width", w); rect.setAttribute("height", 28); rect.setAttribute("rx", 14);
-      rect.setAttribute("fill", "#0f172a"); rect.setAttribute("stroke", n.color); rect.setAttribute("stroke-width", n.id === "index" ? "2.4" : "1.5");
+      rect.setAttribute("stroke", n.color); rect.setAttribute("stroke-width", n.id === "index" ? "2.4" : "1.5");
       const txt = document.createElementNS(ns, "text");
-      txt.setAttribute("fill", "#f8fafc"); txt.setAttribute("font-size", "10"); txt.setAttribute("text-anchor", "middle"); txt.setAttribute("dominant-baseline", "central"); txt.textContent = n.label;
+      txt.classList.add("kg-node-label");
+      txt.setAttribute("font-size", "10"); txt.setAttribute("text-anchor", "middle"); txt.setAttribute("dominant-baseline", "central"); txt.textContent = n.label;
       g.appendChild(rect); g.appendChild(txt); nLayer.appendChild(g);
       g.onmouseenter = () => {
         hovered = n; tip.replaceChildren();
