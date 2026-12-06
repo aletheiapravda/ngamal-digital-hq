@@ -51,6 +51,11 @@ Selain itu, penanganan kesalahan pada beberapa proses asinkron (*asynchronous pr
 Failed to fetch
 ```
 
+<img src="/assets/dayli-activities.png" alt="Login Daily Activities" style="max-width:360px;width:100%;border-radius:10px;display:block;margin:1rem auto;" />
+
+*Tangkapan layar halaman masuk Daily Activities saat menampilkan pesan galat `Failed to fetch`.*
+
+
 Pesan tersebut menjadi salah satu kendala yang belum berhasil saya selesaikan waktu itu hingga proyek ini akhirnya dihentikan. Dampaknya, aplikasi secara tampilan terlihat sudah tersedia, tetapi belum dapat diandalkan ketika komunikasi dengan *backend* mengalami gangguan.
 
 ##### 2. Kekurangan Arsitektur dan Pemeliharaan Kode
