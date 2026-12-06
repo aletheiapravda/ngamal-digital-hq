@@ -24,7 +24,7 @@ title: "Welcome to Ngamal's Digital Garden"
       </div>
       <p>Sistem informasi yang dikembangkan untuk mendukung digitalisasi data Potensi dan Sumber Kesejahteraan Sosial (PSKS) pada DINSOSP3A Kabupaten Manggarai Barat. Menghadirkan informasi persebaran LKS melalui visualisasi spasial serta fasilitas pemantauan dan pengelolaan data.</p>
       <div class="ngamal-project-actions">
-        <a href="https://si-inuk-cpns-skp.pages.dev/" target="_blank" rel="noopener noreferrer" class="ngamal-btn-primary">Buka Aplikasi SI-INUK ↗</a>
+        <a href="https://si-inuk-ten.vercel.app/" target="_blank" rel="noopener noreferrer" class="ngamal-btn-primary">Buka Aplikasi SI-INUK ↗</a>
         <a href="/craft/si-inuk" class="ngamal-btn-secondary">Baca Studi Kasus</a>
       </div>
     </div>
