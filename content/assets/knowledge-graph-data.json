@@ -185,6 +185,14 @@
       "url": "/mindmap/pemetaan-spasial-layanan-publik"
     },
     {
+      "id": "notes/arsip-kegagalan-daily-activities",
+      "title": "Arsip Kegagalan Daily Activities: Awal Mula Team-Hub Ada",
+      "label": "Arsip Kegagalan Daily Activities: Awal Mul...",
+      "category": "Digital Notes",
+      "color": "#c084fc",
+      "url": "/notes/arsip-kegagalan-daily-activities"
+    },
+    {
       "id": "notes/catatan-dapur-teknis-lintas-proyek",
       "title": "Catatan Dapur Teknis: Otomatisasi Indeks, PWA, Keamanan Spasial, dan Hak Akses Lintas Proyek",
       "label": "Catatan Dapur Teknis: Otomatisasi Indeks, ...",
@@ -228,23 +236,8 @@
   "links": [
     {
       "source": "about",
-      "target": "craft/si-inuk",
-      "label": "Terkait"
-    },
-    {
-      "source": "about",
-      "target": "craft/pin-dinsosp3a",
-      "label": "Terkait"
-    },
-    {
-      "source": "about",
-      "target": "future-blueprint/blueprint-pin-dinsosp3a",
-      "label": "Arah Integrasi"
-    },
-    {
-      "source": "about",
-      "target": "craft/team-hub-01-overview",
-      "label": "Terkait"
+      "target": "mindmap/ekosistem-digital-pelayanan-sosial",
+      "label": "Mewadahi"
     },
     {
       "source": "contact",
@@ -500,6 +493,21 @@
       "source": "mindmap/pemetaan-spasial-layanan-publik",
       "target": "future-blueprint/blueprint-pin-dinsosp3a",
       "label": "Arah Integrasi"
+    },
+    {
+      "source": "notes/arsip-kegagalan-daily-activities",
+      "target": "craft/team-hub-01-overview",
+      "label": "Terkait"
+    },
+    {
+      "source": "notes/arsip-kegagalan-daily-activities",
+      "target": "craft/si-inuk",
+      "label": "Terkait"
+    },
+    {
+      "source": "notes/arsip-kegagalan-daily-activities",
+      "target": "craft/pin-dinsosp3a",
+      "label": "Terkait"
     },
     {
       "source": "notes/catatan-dapur-teknis-lintas-proyek",
