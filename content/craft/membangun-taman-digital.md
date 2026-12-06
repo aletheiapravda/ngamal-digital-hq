@@ -21,14 +21,16 @@ Berikut adalah perjalanan lengkap di balik layar bagaimana taman digital ini dib
 
 Sebelum menyentuh satu baris kode pun, langkah pertama adalah menetapkan arah estetika. Sebuah ruang baca yang nyaman harus menyingkirkan gangguan visual—bebas dari _pop-up_ yang mengganggu, bebas iklan, dan mengutamakan ruang kosong (_whitespace_) yang lega.
 
-Saya merancang struktur navigasi _sidebar_ kiri permanen layaknya ruang kerja arsitektural agar pengunjung dapat langsung menjelajahi empat pilar utama:
+Saya merancang struktur navigasi *sidebar* kiri permanen layaknya ruang kerja arsitektural agar pengunjung dapat menjelajahi seluruh ekosistem pengetahuan dengan alur yang alami:
 
-- **About:** Pintu perkenalan mengenai siapa saya, nilai yang dipegang, dan kanal untuk terhubung.
-- **Craft:** Galeri karya nyata dan catatan rekayasa di balik proyek-proyek digital yang saya bangun (seperti [[craft/team-hub-01-overview|Team-Hub]] dan [[craft/pin-dinsosp3a|PIN DINSOSP3A]]).
-- **Future Blueprint:** Peta jalan visi jangka panjang dan arah pengembangan ke depan.
-- **MindMap:** Jaringan catatan belajar dan konsep yang saling bertautan.
-
----
+* **Home:** Dasbor utama yang menampilkan karya digital aktif beserta status pengembangan dan akses langsung menuju setiap aplikasi.
+* **EXPLORE (Lima Ruang Eksplorasi):**
+  * **Knowledge Graph:** Peta jaringan visual interaktif yang menghubungkan seluruh simpul catatan dan relasinya secara otomatis.
+  * **Project Showcase:** Galeri karya nyata dan studi kasus rekayasa di balik aplikasi yang dibangun (seperti **SI-INUK**, **PIN DINSOSP3A**, dan **Team-Hub**).
+  * **Ideas & Insights:** Kerangka gagasan payung dan pemikiran sistemik lintas proyek.
+  * **Future Blueprint:** Peta jalan visi jangka panjang dan cetak biru integrasi sistem ke depan.
+  * **Digital Notes:** Catatan teknis, proses pembelajaran, refleksi lapangan, hingga arsip evaluasi (*post-mortem*).
+* **About & Contact:** Ruang perkenalan profil, perjalanan karier, serta kanal terbuka untuk berdiskusi dan berkolaborasi.
 
 ### Tahap 2: Membangun Mesin Situs di Ruang Kerja Cloud (_GitHub Codespaces_)
 
