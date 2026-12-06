@@ -5,43 +5,8 @@ configuration:
   enableSPA: true
   enablePopovers: true
   analytics:
-    provider: plausible
-  locale: id-ID
-  baseUrl: ngamal-digital-hq.aletheiapravda.workers.dev
-  ignorePatterns:
-    - private
-    - templates
-    - .obsidian
-  theme:
-    fontOrigin: googleFonts
-    cdnCaching: true
-    typography:
-      header: Lora
-      body: Plus Jakarta Sans
-      code: IBM Plex Mono
-    colors:
-      lightMode:
-        light: "#FAF9F6"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#2B2B2B"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
-      darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
-  links:
-    markdownLinkResolution: shortest
+  provider: cloudflare
+  token: "de762698ad1f42aa8a8efc1109148861"
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
