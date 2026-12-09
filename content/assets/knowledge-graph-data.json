@@ -25,6 +25,14 @@
       "url": "/craft/membangun-taman-digital"
     },
     {
+      "id": "craft/pin-dinsosp3a-bidang-p3ka",
+      "title": "PIN DINSOSP3A: Integrasi Data Spasial Bidang P3KA & Penyempurnaan Pop-Up Peta",
+      "label": "PIN DINSOSP3A: Integrasi Data Spasial Bida...",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/pin-dinsosp3a-bidang-p3ka"
+    },
+    {
       "id": "craft/pin-dinsosp3a-integrasi-kobotoolbox",
       "title": "PIN DINSOSP3A (Tahap Integrasi Data): KoboToolbox & Pemutakhiran Lintas Bidang (Rehsos & Dayasos)",
       "label": "PIN DINSOSP3A (Tahap Integrasi Data): Kobo...",
@@ -251,17 +259,12 @@
     },
     {
       "source": "craft/membangun-taman-digital",
-      "target": "craft/team-hub-01-overview",
-      "label": "Terkait"
-    },
-    {
-      "source": "craft/membangun-taman-digital",
-      "target": "craft/pin-dinsosp3a",
-      "label": "Terkait"
-    },
-    {
-      "source": "craft/membangun-taman-digital",
       "target": "index",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/pin-dinsosp3a-bidang-p3ka",
+      "target": "craft/pin-dinsosp3a-integrasi-kobotoolbox",
       "label": "Terkait"
     },
     {
