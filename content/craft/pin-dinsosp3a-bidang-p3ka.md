@@ -24,6 +24,12 @@ Dua layanan utama yang dipetakan di seluruh 12 kecamatan Kabupaten Manggarai Bar
 
 ---
 
+
+<div style="text-align: center; margin: 1.25rem 0;">
+  <img src="/assets/pengambilan-data-bidang-p3ka.jpg" alt="Proses pengambilan data dari Bidang P3KA bersama Kak Pramarika Utami" style="max-width: 560px; width: 100%; height: auto; border-radius: 12px; border: 1px solid rgba(128,128,128,0.25); box-shadow: 0 4px 14px rgba(0,0,0,0.08);" />
+  <p style="font-size: 0.85rem; color: var(--gray); margin-top: 0.45rem;"><em>Proses pengambilan data dari Bidang P3KA bersama Kak Pramarika Utami.</em></p>
+</div>
+
 ### 1. Penyesuaian Skema Database Supabase (`CHECK Constraint`)
 
 Saat pengujian unggah massal file Excel untuk **Bidang P3KA**, database Supabase sempat menolak transaksi karena aturan pembatasan lama (`lokasi_kegiatan_nama_bidang_check`) hanya mengizinkan daftar nama bidang awal. 
