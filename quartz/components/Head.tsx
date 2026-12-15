@@ -122,7 +122,7 @@ export default (() => {
             return resource
           }
         })}
-        <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "de762698ad1f42aa8a8efc1109148861"}'></script>
+        <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "e3ec5e96f48f4a47bd3e49151620910d"}'></script>
       </head>
     )
   }

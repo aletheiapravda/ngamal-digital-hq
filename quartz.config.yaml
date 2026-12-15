@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: id-ID
-  baseUrl: ngamal-digital-hq.aletheiapravda.workers.dev
+  baseUrl: ngamals-dg.pages.dev
   ignorePatterns:
     - private
     - templates
