@@ -474,6 +474,21 @@
     },
     {
       "source": "mindmap/konsep-second-brain",
+      "target": "craft/si-inuk",
+      "label": "Terkait"
+    },
+    {
+      "source": "mindmap/konsep-second-brain",
+      "target": "craft/pin-dinsosp3a-integrasi-kobotoolbox",
+      "label": "Terkait"
+    },
+    {
+      "source": "mindmap/konsep-second-brain",
+      "target": "craft/team-hub-01-overview",
+      "label": "Terkait"
+    },
+    {
+      "source": "mindmap/konsep-second-brain",
       "target": "craft/membangun-taman-digital",
       "label": "Terkait"
     },
