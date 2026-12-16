@@ -64,6 +64,23 @@ title: "Welcome to Ngamal's Digital Garden"
     </div>
   </div>
 
+  <div class="ngamal-project-card">
+    <div class="ngamal-project-media">
+      <img src="/assets/dashboard-e-logbook.png" alt="Dashboard E-Logbook" />
+    </div>
+    <div class="ngamal-project-body">
+      <div class="ngamal-project-header">
+        <h3>E-Logbook — Catatan Kerja Harian &amp; E-Signature</h3>
+        <span class="ngamal-status-badge status-evergreen">Aktif &amp; Digunakan</span>
+      </div>
+      <p>Aplikasi logbook kerja pribadi berbasis PWA untuk mencatat aktivitas harian, mengunggah bukti lapangan ke Google Drive, serta validasi tanda tangan digital pimpinan.</p>
+      <div class="ngamal-project-actions">
+        <a href="https://e-logbook.pages.dev/" target="_blank" rel="noopener noreferrer" class="ngamal-btn-primary">Buka Aplikasi E-Logbook ↗</a>
+        <a href="/craft/e-logbook" class="ngamal-btn-secondary">Baca Catatan →</a>
+      </div>
+    </div>
+  </div>
+
 </div>
 
 ---
