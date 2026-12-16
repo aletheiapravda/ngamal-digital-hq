@@ -51,6 +51,56 @@ title: "Welcome to Ngamal's Digital Garden"
     <div class="ngamal-project-media">
       <img src="/assets/team-hub-dashboard.png" alt="Dashboard Team-Hub" />
     </div>
+
+<div class="ngamal-hero">
+  <p class="ngamal-hero-tagline"><strong>Think. Build. Connect. Grow.</strong></p>
+  <p class="ngamal-hero-desc"><em>A personal space to cultivate ideas, document knowledge, explore technology, and transform experiments into meaningful digital solutions.</em></p>
+</div>
+
+---
+
+## Karya Digital
+
+<div class="ngamal-project-list">
+
+  <div class="ngamal-project-card">
+    <div class="ngamal-project-media">
+      <img src="/assets/dashboard-si-inuk.png" alt="Dashboard SI-INUK" />
+    </div>
+    <div class="ngamal-project-body">
+      <div class="ngamal-project-header">
+        <h3>SI-INUK — Sistem Integrasi Navigasi Unit Kesejahteraan Sosial</h3>
+        <span class="ngamal-status-badge status-evergreen">🌳 Implementasi &amp; Sosialisasi</span>
+      </div>
+      <p>Sistem informasi yang dikembangkan untuk mendukung digitalisasi data Potensi dan Sumber Kesejahteraan Sosial (PSKS) pada DINSOSP3A Kabupaten Manggarai Barat. Menghadirkan informasi persebaran LKS melalui visualisasi spasial serta fasilitas pemantauan dan pengelolaan data.</p>
+      <div class="ngamal-project-actions">
+        <a href="https://si-inuk-ten.vercel.app/" target="_blank" rel="noopener noreferrer" class="ngamal-btn-primary">Buka Aplikasi SI-INUK ↗</a>
+        <a href="/craft/si-inuk" class="ngamal-btn-secondary">Baca Studi Kasus</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="ngamal-project-card">
+    <div class="ngamal-project-media">
+      <img src="/assets/peta-utama-pin-dinsosp3a.png" alt="Peta Utama PIN DINSOSP3A" />
+    </div>
+    <div class="ngamal-project-body">
+      <div class="ngamal-project-header">
+        <h3>PIN DINSOSP3A — Pemetaan Informasi Navigasi (PIN) Berbasis Geospasial</h3>
+        <span class="ngamal-status-badge status-budding">🌿 Integrasi Data Lapangan Berjalan</span>
+      </div>
+      <p>Platform informasi dan pemetaan spasial yang menghadirkan visualisasi sebaran informasi seluruh jenis layanan, program kegiatan, bantuan sosial, penanganan bencana, mitra, dan seluruh aktivitas Dinas Sosial P3A di Kabupaten Manggarai Barat.</p>
+      <div class="ngamal-project-actions">
+        <a href="https://pin-dinsosp3a.pages.dev/" target="_blank" rel="noopener noreferrer" class="ngamal-btn-primary">Buka Peta PIN DINSOSP3A ↗</a>
+        <a href="/craft/pin-dinsosp3a-integrasi-kobotoolbox" class="ngamal-btn-secondary">Lihat Progres Data</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="ngamal-project-card">
+    <div class="ngamal-project-media">
+      <img src="/assets/team-hub-dashboard.png" alt="Dashboard E-Logbook" />
+    </div>
     <div class="ngamal-project-body">
       <div class="ngamal-project-header">
         <h3>Team-Hub — All-in-One Team Collaboration Workspace</h3>

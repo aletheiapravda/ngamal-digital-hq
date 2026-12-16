@@ -16,6 +16,14 @@ Dari kebutuhan sederhana untuk melawan lupa, merapikan dokumentasi, serta memuda
 
 ---
 
+
+> 🔗 **Akses Aplikasi:** [Buka Aplikasi E-Logbook](https://e-logbook.pages.dev/)
+
+<div style="text-align: center; margin: 1.25rem 0;">
+  <img src="/assets/dashboard-e-logbook.png" alt="Dashboard Logbook Harian E-Logbook" style="max-width: 640px; width: 100%; height: auto; border-radius: 12px; border: 1px solid rgba(128,128,128,0.25); box-shadow: 0 4px 14px rgba(0,0,0,0.08);" />
+  <p style="font-size: 0.85rem; color: var(--gray); margin-top: 0.45rem;"><em>Tampilan antarmuka Dashboard Logbook Harian dengan grafik progres, bukti Google Drive, dan validasi tanda tangan digital.</em></p>
+</div>
+
 ### Perbedaan Ruang Kerja: E-Logbook vs Team-Hub
 
 Meski sama-sama berangkat dari kebutuhan mencatat dan memantau pekerjaan, **E-Logbook** dan **[[craft/team-hub-01-overview|Team-Hub]]** memiliki cakupan penggunaan yang berbeda dan saling melengkapi:
