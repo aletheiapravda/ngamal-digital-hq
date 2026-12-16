@@ -5,6 +5,7 @@ title: Project Showcase
 Daftar karya, aplikasi yang sedang dibangun, serta dokumentasi rekayasa di balik layar.
 
 ### Proyek & Eksplorasi Utama
+- [[craft/e-logbook|e-logbook: Melawan Lupa]] *(🌳 Evergreen)*
 - [[craft/membangun-taman-digital|Membangun Ngamal's Digital Garden: Merancang Rumah Digital dari Nol]] *(🌳 Evergreen)*
 - [[craft/pin-dinsosp3a-bidang-p3ka|PIN DINSOSP3A: Integrasi Data Spasial Bidang P3KA & Penyempurnaan Pop-Up Peta]] *(🌳 Evergreen)*
 - [[craft/pin-dinsosp3a-integrasi-kobotoolbox|PIN DINSOSP3A (Tahap Integrasi Data): KoboToolbox & Pemutakhiran Lintas Bidang (Rehsos & Dayasos)]] *(🌿 Budding)* — [Live Demo](https://pin-dinsosp3a.pages.dev/)

@@ -17,6 +17,14 @@
       "url": "/contact"
     },
     {
+      "id": "craft/e-logbook",
+      "title": "e-logbook: Melawan Lupa",
+      "label": "e-logbook: Melawan Lupa",
+      "category": "Project Showcase",
+      "color": "#22c55e",
+      "url": "/craft/e-logbook"
+    },
+    {
       "id": "craft/membangun-taman-digital",
       "title": "Membangun Ngamal's Digital Garden: Merancang Rumah Digital dari Nol",
       "label": "Membangun Ngamal's Digital Garden: Meranca...",
@@ -255,6 +263,11 @@
     {
       "source": "contact",
       "target": "about",
+      "label": "Terkait"
+    },
+    {
+      "source": "craft/e-logbook",
+      "target": "craft/team-hub-01-overview",
       "label": "Terkait"
     },
     {
